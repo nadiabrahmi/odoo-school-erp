@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_releve_note" inherit_id="inscriptions.report_releve">
+        <xpath expr="//table[@class='releve_data']/tr[1]" position="after">
+            <t t-if="o.resultats_ids">
+                <t t-foreach="o.resultats_ids" t-as="t">
+                    <t t-if="t.semestre_id.code == 1">
+                        <tr>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.matiere_id.mat_name"></span>
+                            </td>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.note_final"></span>
+                            </td>
+                        </tr>
+                    </t>
+                </t>
+            </t>
+        </xpath>
+        <xpath expr="//table[@class='data_releve2']/tr[1]" position="after">
+            <t t-if="o.resultats_ids">
+                <t t-foreach="o.resultats_ids" t-as="t">
+                    <t t-if="t.semestre_id.code == 2">
+                        <tr>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.matiere_id.mat_name"></span>
+                            </td>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.note_final"></span>
+                            </td>
+                        </tr>
+                    </t>
+                </t>
+            </t>
+        </xpath>
+    </template>
+</odoo>

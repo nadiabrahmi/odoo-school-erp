@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_inscription">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h1 align="center">Attestation de scolarité</h1>
+                        <div class="oe_structure"/>
+                        <br/>
+                        <br/>
+                        <span style="font-family: 'Helvetica';font-size: 18px; ">
+                            <div class="row" style="padding: 30px">
+                                <span style="padding-left: 40px">Le directeur de l'école Ibn Sina d'Oujda, atteste que
+                                    l'élève:
+                                    <strong>
+                                        <t t-esc="doc.eleve_id.l_name"></t>
+                                        <t></t>
+                                        <t t-esc="doc.eleve_id.f_name"></t>
+                                    </strong>
+                                </span>
+                                <br/>
+                                C.N.E:
+                                <strong>
+                                    <t t-esc="doc.eleve_id.cne"></t>
+                                </strong>
+                                <br/>
+                                Né(e) le:
+                                <strong>
+                                    <t t-esc="doc.eleve_id.date"></t>
+                                </strong>
+                                à:
+                                <strong>
+                                    <t t-esc="doc.eleve_id.ville"></t>
+                                </strong>
+                                <br/>
+                                Est inscrit(e) dans notre établissement au titre de
+                                l'année scolaire
+                                <strong>
+                                    <t t-esc="doc.annee"></t>
+                                </strong>
+                                <br/>
+                                Niveau:
+                                <strong>
+                                    <t t-esc="doc.classe_id.name"></t>
+                                </strong>
+                                <br/>
+                                classe:
+                                <strong>
+                                    <t t-esc="doc.niveau"></t>
+                                </strong>
+                                <br/>
+                                <t t-if="doc.niveau == 'Lycée'  ">
+                                    Filière :
+                                    <strong>
+                                        <t t-esc="doc.filiere_id.fil_name"></t>
+                                    </strong>
+                                </t>
+                                <br/>
+                                <br/>
+                            </div>
+                            <p align="right" style="padding-right: 50px">
+                                Oujda le
+                                <span t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"></span>
+                                <br/>
+                                Le Directeur
+                            </p>
+                            <br/>
+                            <br/>
+                        </span>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

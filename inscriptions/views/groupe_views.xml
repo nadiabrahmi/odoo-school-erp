@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="groupe_list_view">
+            <field name="name">List des groupes</field>
+            <field name="model">inscriptions.groupe</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="gr_name"/>
+                    <field name="classe_id"/>
+                    <field name="niveau_id" invisible="1"/>
+                    <field name="niveau" invisible="1"/>
+                    <field name="filiere_id" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="groupe_form_view">
+            <field name="name">groupes </field>
+            <field name="model">inscriptions.groupe</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_button_box">
+                            <button name="open_timesheet" type="object"
+                                    class="oe_stat_button" icon="fa-calendar" string="Emplois Temps">
+                            </button>
+                            <button name="open_students" type="object"
+                                    class="oe_stat_button" icon="fa-users" string="Elèves">
+                            </button>
+                        </div>
+                        <group>
+                            <field name="gr_name"/>
+                            <field name="niveau_id"/>
+                            <field name="niveau" invisible="1"/>
+                            <field name="classe_id"/>
+                            <field name="filiere_id" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                            <field name="matieres_ids" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}" readonly="True"
+                                   widget="many2many_tags"/>
+                            <field name="matieres_ids2" attrs="{'invisible':[('niveau', '=', 'Lycée')]}" readonly="True"
+                                   widget="many2many_tags"/>
+<!--                            <field name="professeurs_ids" widget="many2many_tags"></field>-->
+                            <field name="nombre_eleves"/>
+                        </group>
+                    </sheet>
+                    <notebook>
+                    </notebook>
+                </form>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="groupe_action_window">
+            <field name="name">List des groupes</field>
+            <field name="res_model">inscriptions.groupe</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <!--     Top menu item -->
+        <!--    <menuitem name="inscriptions" id="inscriptions.menu_root"/>-->
+
+        <!--    &lt;!&ndash; menu categories &ndash;&gt;-->
+
+        <!--    <menuitem name="Groupes" id="inscriptions_groupe_cat" parent="inscriptions.menu_root"/>-->
+
+        <!--    <menuitem name="List des Groupes" id="inscriptions_groupes_list" parent="inscriptions_groupe_cat"-->
+        <!--              action="groupe_action_window"/>-->
+    </data>
+</odoo>

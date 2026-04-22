@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="emplois_list_view">
+            <field name="name">List des emplois du temps</field>
+            <field name="model">emploistemps.emploitemps</field>
+            <field name="arch" type="xml">
+                <tree string="My Tree">
+                    <field name="annee_scolaire_id"/>
+                    <field name="niveau_id"/>
+                    <field name="niveau" invisible="1"/>
+                    <field name="classe_id"/>
+                    <field name="filiere_id" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                    <field name="groupe_id"/>
+                </tree>
+            </field>
+        </record>
+
+<!--         form view-->
+        <record model="ir.ui.view" id="emplois_form_view">
+            <field name="name">Emploi du temps </field>
+            <field name="model">emploistemps.emploitemps</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <h1>Emplois du temps</h1>
+                        <group>
+                            <field name="annee_scolaire_id"/>
+                            <field name="niveau_id"/>
+                            <field name="niveau" invisible="1"/>
+                            <field name="classe_id"/>
+                            <field name="filiere_id" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                            <field name="groupe_id"/>
+                        </group>
+                        <notebook>
+                            <page string="Emplois du temps">
+                                <field name="tables_ids" nolabel="1" colspan="4">
+                                    <tree string="Emploi du temps" editable="top">
+                                        <field name="jour"/>
+                                        <field name="salle" string="Salle"/>
+                                        <field name="start" widget="float_time"/>
+                                        <field name="end_time" widget="float_time"/>
+                                        <field name="matiere_id"/>
+                                        <field name="enseignant_id"/>
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+<!--        completer dans la classe employées du module hr-->
+        <record id="view_employ_form_inherit" model="ir.ui.view">
+            <field name="name">hr.employee.form.inherit</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="/form/sheet/div/div/notebook/page[3]" position="after">
+                    <page string="Emploi du temps" attrs="{'invisible':[('job_title', '!=', 'Enseignant')]}">
+                        <field name="plannings" nolabel="1" colspan="4">
+                            <tree string="Emplois du temps">
+                                <field name="annee"/>
+                                <field name="cla" string="Classe"/>
+                                <field name="groupe"/>
+                                <field name="jour"/>
+                                <field name="salle" string="Salle"/>
+                                <field name="start" widget="float_time"/>
+                                <field name="end_time" widget="float_time"/>
+                            </tree>
+                        </field>
+                    </page>
+                </xpath>
+                <xpath expr="/form/sheet/div/div/notebook/page[4]" position="inside">
+                    <group>
+                        <field name="nombre_heurs" string="Nombre d'heures" attrs="{'invisible':[('job_title', '!=', 'Enseignant')]}"/>
+                    </group>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        completer dans la classe inscription du module inscription-->
+        <record id="view_inscrip_form_inherit" model="ir.ui.view">
+            <field name="name">inscriptions.inscription.form.inherit</field>
+            <field name="model">inscriptions.inscription</field>
+            <field name="inherit_id" ref="inscriptions.inscription_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="/form/sheet/notebook/page[2]/field[@name='absences_ids']/tree/field[@name='date']"
+                       position="before">
+                    <field name="seance_id"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        completer dans la classe salle du module inscription-->
+        <record id="view_salle_form_inherit" model="ir.ui.view">
+            <field name="name">inscriptions.salle.form.inherit</field>
+            <field name="model">inscriptions.salle</field>
+            <field name="inherit_id" ref="inscriptions.salle_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="/form/sheet/notebook/page[1]" position="before">
+                    <page string="Emplois du temps">
+                        <field name="emplois_ids">
+                            <tree string="Emploi du temps">
+                                <field name="annee"/>
+                                <field name="cla" string="Classe"/>
+                                <field name="groupe"/>
+                                <field name="jour"/>
+                                <field name="salle" string="Salle"/>
+                                <field name="start" widget="float_time"/>
+                                <field name="end_time" widget="float_time"/>
+                            </tree>
+                        </field>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="emplois_action_window">
+            <field name="name">List des emplois du temps</field>
+            <field name="res_model">emploistemps.emploitemps</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <!-- Top menu item -->
+        <menuitem name="Emplois du temps" id="emploistemps.menu_root"/>
+
+        <menuitem name="List des emplois du temps" id="timetable_emplois_cat" parent="emploistemps.menu_root"
+                  action="emplois_action_window"/>
+    </data>
+</odoo>

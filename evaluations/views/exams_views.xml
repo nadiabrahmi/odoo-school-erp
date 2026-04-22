@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+        <record model="ir.ui.view" id="examen_list_view">
+            <field name="name">List des examens</field>
+            <field name="model">evaluations.examen</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="numero"/>
+                    <field name="type_id"/>
+                    <field name="date"/>
+                    <field name="annee_scolaire_id"/>
+                    <field name="niveau" invisible="1"/>
+                    <field name="classe"/>
+                    <field name="filiere" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                    <field name="matiere_id"/>
+                </tree>
+            </field>
+        </record>
+        <record id="examen_search_view" model="ir.ui.view">
+            <field name="name">evaluation.search.view</field>
+            <field name="model">evaluations.evaluation</field>
+            <field name="arch" type="xml">
+                <search string="Evaluation">
+                    <filter name="group_examen_id" string="Type" icon="terp-partner"
+                            context="{'group_by':'type_id'}"/>
+                    <filter name="group_exam_id" string="Année" icon="terp-partner"
+                            context="{'group_by':'annee_scolaire_id'}"/>
+                    <filter name="group_class_id" string="classe" icon="terp-partner"
+                            context="{'group_by':'classe'}"/>
+                </search>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="examen_form_view">
+            <field name="name">Examen</field>
+            <field name="model">evaluations.examen</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1>
+                                <group>
+                                    <field name="type_id"/>
+                                </group>
+                            </h1>
+                        </div>
+                        <group>
+                            <field name="numero"/>
+                            <field name="date"/>
+                            <field name="annee_scolaire_id"/>
+                            <field name="niveau_id"/>
+                            <field name="niveau" invisible="1"/>
+                            <field name="classe"/>
+                            <field name="filiere" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                            <field name="matiere_id"/>
+                            <field name="duree" widget="float_time"/>
+                            <field name="coefficient"/>
+                        </group>
+                        <notebook>
+                            <page string="List des notes">
+                                <field name="notes_ids" nolabel="1" colspan="4">
+                                    <tree string="Notes" editable="top">
+                                        <field name="type"/>
+                                        <field name="eleve_id"/>
+                                        <field name="note"/>
+                                        <field name="matiere_id"/>
+                                        <field name="classe_id"/>
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="exam_type_list_view">
+            <field name="name">List des type d'examen</field>
+            <field name="model">evaluations.examen.type</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="nom"/>
+                </tree>
+            </field>
+        </record>
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="type_exam_form_view">
+            <field name="name">type examen</field>
+            <field name="model">evaluations.examen.type</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="nom" placeholder="e.g Examen National"/>
+                        </group>
+                        <notebook>
+
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <!--        <record id="view_semestre_form_inherit" model="ir.ui.view">-->
+        <!--            <field name="name">inscriptions.semsetre.form.inherit</field>-->
+        <!--            <field name="model">inscriptions.semsetre</field>-->
+        <!--            <field name="inherit_id" ref="inscriptions.semestre_form_view"/>-->
+        <!--            <field name="arch" type="xml">-->
+        <!--                <xpath expr="/form/sheet/notebook" position="inside">-->
+        <!--                    <page string="list des Evaluations">-->
+        <!--                        <field name="evaluations_ids"></field>-->
+        <!--                    </page>-->
+        <!--                </xpath>-->
+        <!--            </field>-->
+        <!--        </record>-->
+        <!-- actions opening views on models -->
+        <record model="ir.actions.act_window" id="examens_action_window">
+            <field name="name">List des examens</field>
+            <field name="res_model">evaluations.examen</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <record model="ir.actions.act_window" id="exam_type_action_window">
+            <field name="name">List des types d'examens</field>
+            <field name="res_model">evaluations.examen.type</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <!-- Top menu item -->
+        <menuitem name="Evaluations" id="evaluations.menu_root"/>
+
+        <!-- menu categories -->
+
+        <menuitem name="Examens" id="evaluations_exam_cat" parent="evaluations.menu_root"/>
+        <menuitem name="List des examens" id="evaluations_examen_list" parent="evaluations_exam_cat"
+                  action="examens_action_window"/>
+        <menuitem name="List des types d'examens" id="evaluations_type_exam_list" parent="evaluations_exam_cat"
+                  action="exam_type_action_window"/>
+    </data>
+</odoo>

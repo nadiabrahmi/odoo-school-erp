@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_reglements_reglement_admin,reglements.reglement,model_reglements_reglement,inscriptions.group_inscriptions_admin,1,1,1,1
+access_reglements_paiement_type_admin,reglements.paiement_type,model_reglements_paiement_type,inscriptions.group_inscriptions_admin,1,1,1,1
+access_reglements_paiement_admin,reglements.paiement,model_reglements_paiement,inscriptions.group_inscriptions_admin,1,1,1,1
+
+access_reglements_reglement_gest_adm,reglements.reglement,model_reglements_reglement,inscriptions.group_inscriptions_gest_adm,1,1,1,1
+access_reglements_paiement_type_gest_adm,reglements.paiement_type,model_reglements_paiement_type,inscriptions.group_inscriptions_gest_adm,1,0,0,0
+access_reglements_paiement_gest_adm,reglements.paiement,model_reglements_paiement,inscriptions.group_inscriptions_gest_adm,1,1,1,1

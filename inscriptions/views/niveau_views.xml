@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="niveau_list_view">
+            <field name="name">List des niveaux</field>
+            <field name="model">inscriptions.niveau</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="niv_name"/>
+                </tree>
+            </field>
+        </record>
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="niveau_form_view">
+            <field name="name">Niveau </field>
+            <field name="model">inscriptions.niveau</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_button_box name">
+                            <button name="open_classes" type="object"
+                                    class="oe_stat_button" icon="fa-sitemap" string="Classes">
+                            </button>
+                            <button name="open_enseigant" type="object"
+                                    class="oe_stat_button" icon="fa-user-md" string="Enseignants">
+                            </button>
+                            <button name="open_matieres" type="object"
+                                    class="oe_stat_button" icon="fa-book" string="Matières">
+                            </button>
+                        </div>
+                        <group>
+                            <field name="niv_name" placeholder="e.g Lycée"/>
+                            <field name="num_classes"/>
+                            <field name="num_employee"/>
+                            <field name="num_groupes"/>
+                        </group>
+                        <!--                    <notebook>-->
+                        <!--                        <page string="list des classes">-->
+                        <!--                            <field name="classes_ids"></field>-->
+                        <!--                        </page>-->
+                        <!--                    </notebook>-->
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="view_employ_form_inherit" model="ir.ui.view">
+            <field name="name">hr.employee.form.inherit</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='job_title']" position="after">
+                    <field name="niveau_id" attrs="{'invisible':[('job_title', '!=', 'Enseignant')]}"/>
+                    <field name="matiere_id" attrs="{'invisible':[('job_title', '!=', 'Enseignant')]}"/>
+                </xpath>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="niveau_action_window">
+            <field name="name">List des niveaux</field>
+            <field name="res_model">inscriptions.niveau</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <!-- Top menu item -->
+        <menuitem name="Scolarité" id="inscriptions.menu_root"/>
+
+        <!-- menu categories -->
+
+        <menuitem name="Niveaux" id="inscriptions_niveau_cat" parent="inscriptions.menu_root" sequence="1"
+         action="niveau_action_window"/>
+
+<!--        <menuitem name="List des niveaux" id="inscriptions_niveaux_list" parent="inscriptions_niveau_cat"-->
+<!--                  action="niveau_action_window"/>-->
+    </data>
+</odoo>

@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_transport_bus_admin,transport.bus,model_transport_bus,inscriptions.group_inscriptions_admin,1,1,1,1
+access_transport_modele_admin,transport.modele,model_transport_modele,inscriptions.group_inscriptions_admin,1,1,1,1
+access_transport_modele_brand_admin,transport.modele.brand,model_transport_modele_brand,inscriptions.group_inscriptions_admin,1,1,1,1
+
+access_transport_bus_gest_adm,transport.bus,model_transport_bus,inscriptions.group_inscriptions_gest_adm,1,1,1,1
+access_transport_modele_gest_adm,transport.modele,model_transport_modele,inscriptions.group_inscriptions_gest_adm,1,1,1,1
+access_transport_modele_brand_gest_adm,transport.modele.brand,model_transport_modele_brand,inscriptions.group_inscriptions_gest_adm,1,1,1,1

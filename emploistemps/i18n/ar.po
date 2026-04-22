@@ -1,0 +1,353 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* emploistemps
+#
+msgid ""
+msgstr "استعمال الزمن"
+"Project-Id-Version: Odoo Server 12.0-20210218\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-07-28 09:54+0000\n"
+"PO-Revision-Date: 2021-07-28 09:54+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Année scolaire</b>"
+msgstr "السنة الدراسية"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Filiere</b>"
+msgstr "شعبة"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Jeudi</b>"
+msgstr "الخميس"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Lundi</b>"
+msgstr "الاثنين"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Mardi</b>"
+msgstr "الثلاثاء"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Mercredi</b>"
+msgstr "الاربعاء"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Niveau</b>"
+msgstr "مستوى"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Samedi</b>"
+msgstr "السبت"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Time</b>"
+msgstr "الوقت"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>Vendredi</b>"
+msgstr "الجمعة"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>classe</b>"
+msgstr "القسم"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "<b>groupe</b>"
+msgstr "مجموعة"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__annee_scolaire_id
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__annee
+msgid "Annee Scolaire"
+msgstr "السنة الدراسية"
+
+#. module: emploistemps
+#: sql_constraint:emploistemps.emploitemps:0
+msgid "Ce groupe a déjà un emploi cette année ! "
+msgstr "هذه المجموعة لديها استعمال الزمن لهذه السنة"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__classe_id
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__cla
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_employ_form_inherit
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_salle_form_inherit
+msgid "Classe"
+msgstr "القسم"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__create_uid
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__create_date
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__display_name
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__display_name
+#: model:ir.model.fields,field_description:emploistemps.field_report_emploistemps_report_timetable__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.report_timetable
+msgid "Emlpois du temps"
+msgstr "استعمال الزمن"
+
+#. module: emploistemps
+#: model:ir.actions.report,name:emploistemps.report_timetable_card
+msgid "Emlpois du temps (PDF)"
+msgstr "استعمال الزمن (pdf)"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_inscriptions_groupe__emplois_ids
+#: model:ir.model.fields,field_description:emploistemps.field_inscriptions_salle__emplois_ids
+msgid "Emplois"
+msgstr ""
+
+#. module: emploistemps
+#: model:ir.ui.menu,name:emploistemps.menu_root
+#: model:ir.ui.menu,name:emploistemps.timetable_emplois_cat
+#: model_terms:ir.ui.view,arch_db:emploistemps.emplois_form_view
+msgid "Emplois du temps"
+msgstr "استعمال الزمن"
+
+#. module: emploistemps
+#: model:ir.model,name:emploistemps.model_hr_employee
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__enseignant_id
+msgid "Enseignant"
+msgstr "الاستاذ"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__filiere_id
+msgid "Filiere"
+msgstr "الشعبة"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__group
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__groupe_id
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__groupe
+msgid "Groupe"
+msgstr "المجموعة"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__end_time
+msgid "Heure de fin"
+msgstr "ساعة النهاية"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__start
+msgid "Heure début"
+msgstr "ساعة البداية"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__id
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__id
+#: model:ir.model.fields,field_description:emploistemps.field_report_emploistemps_report_timetable__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: emploistemps
+#: selection:emploistemps.emploitempsline,jour:0
+msgid "Jeudi"
+msgstr "الخميس"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__jour
+msgid "Jour"
+msgstr "يوم"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps____last_update
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline____last_update
+#: model:ir.model.fields,field_description:emploistemps.field_report_emploistemps_report_timetable____last_update
+msgid "Last Modified on"
+msgstr "آخر تعديل في"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__write_uid
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__write_date
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: emploistemps
+#: model:ir.actions.act_window,name:emploistemps.emplois_action_window
+msgid "List des emplois du temps"
+msgstr "قائمة استعمالات الزمن"
+
+#. module: emploistemps
+#: selection:emploistemps.emploitempsline,jour:0
+msgid "Lundi"
+msgstr "الاثنين"
+
+#. module: emploistemps
+#: selection:emploistemps.emploitempsline,jour:0
+msgid "Mardi"
+msgstr "الثلاثاء"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__matiere_id
+msgid "Matiere"
+msgstr "مادة"
+
+#. module: emploistemps
+#: selection:emploistemps.emploitempsline,jour:0
+msgid "Mercredi"
+msgstr "الاربعاء"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.emplois_list_view
+msgid "My Tree"
+msgstr "شجرة"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__enseigant_name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__niveau
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__niveau_id
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__niveau
+msgid "Niveau"
+msgstr "مستوى"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_hr_employee__nombre_heurs
+msgid "Nombre Heurs"
+msgstr "عدد الساعات"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_employ_form_inherit
+msgid "Nombre d'heures"
+msgstr "عدد الساعات"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_hr_employee__plannings
+msgid "Plannings"
+msgstr "استعمال الزمن"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__salle
+#: model_terms:ir.ui.view,arch_db:emploistemps.emplois_form_view
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_employ_form_inherit
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_salle_form_inherit
+msgid "Salle"
+msgstr "قاعة"
+
+#. module: emploistemps
+#: selection:emploistemps.emploitempsline,jour:0
+msgid "Samedi"
+msgstr "السبت"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_inscriptions_absence__seance_id
+msgid "Seance"
+msgstr "حصة"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitempsline__table_id
+msgid "Table"
+msgstr "جدول"
+
+#. module: emploistemps
+#: model:ir.model.fields,field_description:emploistemps.field_emploistemps_emploitemps__tables_ids
+msgid "Tables"
+msgstr "جداول"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.emplois_form_view
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_employ_form_inherit
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_salle_form_inherit
+msgid "Time Table"
+msgstr ""
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.emplois_form_view
+msgid "TimeTable"
+msgstr "استعمال الزمن"
+
+#. module: emploistemps
+#: model:ir.model,name:emploistemps.model_report_emploistemps_report_timetable
+msgid "Timetable details"
+msgstr " تفاصيل استعمال الزمن"
+
+#. module: emploistemps
+#: selection:emploistemps.emploitempsline,jour:0
+msgid "Vendredi"
+msgstr "الجمعة"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_salle_form_inherit
+msgid "emplois du temps"
+msgstr ""
+
+#. module: emploistemps
+#: model:ir.model,name:emploistemps.model_emploistemps_emploitemps
+msgid "emploistemps.emploitemps"
+msgstr "استعمال الزمن"
+
+#. module: emploistemps
+#: model:ir.model,name:emploistemps.model_emploistemps_emploitempsline
+msgid "emploistemps.emploitempsline"
+msgstr "سطر من استعمال الزمن"
+
+#. module: emploistemps
+#: model:ir.model,name:emploistemps.model_employees_employee
+msgid "employees.employee"
+msgstr "الموظف"
+
+#. module: emploistemps
+#: model:ir.model,name:emploistemps.model_inscriptions_absence
+msgid "inscriptions.absence"
+msgstr "الغياب"
+
+#. module: emploistemps
+#: model:ir.model,name:emploistemps.model_inscriptions_groupe
+msgid "inscriptions.groupe"
+msgstr "المجموعة"
+
+#. module: emploistemps
+#: model:ir.model,name:emploistemps.model_inscriptions_salle
+msgid "inscriptions.salle"
+msgstr "القاعة"
+
+#. module: emploistemps
+#: model_terms:ir.ui.view,arch_db:emploistemps.view_employ_form_inherit
+msgid "time table"
+msgstr "استعمال الزمن"
+

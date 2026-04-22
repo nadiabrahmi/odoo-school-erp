@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <!-- explicit list view definition-->
+
+    <record model="ir.ui.view" id="remise_list_view">
+      <field name="name">List des remises</field>
+      <field name="model">inscriptions.remise</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="rname"/>
+          <field name="remise"/>
+        </tree>
+      </field>
+    </record>
+
+ <!-- explicit form view definition -->
+
+     <record model="ir.ui.view" id="remise_form_view">
+      <field name="name">Remises</field>
+      <field name="model">inscriptions.remise</field>
+      <field name="arch" type="xml">
+        <form>
+            <h1> <field name="rname"/></h1>
+          <group>
+            <field name="rname"/>
+            <field name="remise"/>
+          </group>
+          <notebook>
+           <page string="list des élèves">
+             <field name="eleves_ids"></field>
+            </page>
+          </notebook>
+        </form>
+      </field>
+    </record>
+    <!-- actions opening views on models -->
+
+     <record model="ir.actions.act_window" id="remise_action_window">
+      <field name="name">List des remises</field>
+      <field name="res_model">inscriptions.remise</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+    <!-- Top menu item -->
+     <menuitem name="Scolarité" id="inscriptions.menu_root"/>
+
+    <!-- menu categories -->
+
+    <menuitem name="Configuration" id="inscription_configuration" parent="inscriptions.menu_root"/>
+
+    <menuitem name="List des remises" id="inscriptions_remises_list" parent="inscription_configuration"
+              action="remise_action_window"/>
+  </data>
+</odoo>

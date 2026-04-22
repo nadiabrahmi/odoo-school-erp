@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_releve">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h1 align="center">Relevé de notes semestre 1</h1>
+                        <div class="oe_structure"/>
+                        <br/>
+                        <br/>
+                        <div class="row" align="left">
+                            <table>
+                                <tr>
+                                    <td>Nom et prénom :
+                                        <strong>
+                                            <t t-esc="o.eleve_id.l_name"></t>
+                                            <t></t>
+                                            <t t-esc="o.eleve_id.f_name"></t>
+                                        </strong>
+                                    </td>
+                                    <td>Numéro d'inscription :
+                                        <strong>
+                                            <t t-esc="o.code"></t>
+                                        </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Né(e) le :
+                                        <strong>
+                                            <t t-esc="o.eleve_id.date"></t>
+                                        </strong>
+                                        à:
+                                        <strong>
+                                            <t t-esc="o.eleve_id.ville"></t>
+                                        </strong>
+                                    </td>
+                                    <td>ville
+                                        <strong>
+                                            Oujda
+                                        </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Niveau:
+                                        <strong>
+                                            <t t-esc="o.niveau"></t>
+                                        </strong>
+                                    </td>
+                                    <td>classe:
+                                        <strong>
+                                            <t t-esc="o.classe_id.name"></t>
+                                        </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <t t-if="o.niveau == 'Lycée'  ">
+                                            Filière :
+                                            <strong>
+                                                <t t-esc="o.filiere_id.fil_name"></t>
+                                            </strong>
+                                        </t>
+                                    </td>
+                                    <td>année scolaire
+                                        <strong>
+                                            <t t-esc="o.annee"></t>
+                                        </strong>
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <br/>
+                        <br/>
+                        <table width="100%" style="border: 2px solid black;" class="releve_data">
+                            <tr>
+                                <td width="25%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Matières</b>
+                                </td>
+                                <td width="25%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Notes</b>
+                                </td>
+                            </tr>
+                        </table>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <p style="page-break-after:always;">
+                            <h1 align="center">Relevé de notes semestre 2</h1>
+                            <br/>
+                            <br/>
+                            <table width="100%" style="border: 2px solid black;" class="data_releve2">
+                                <tr>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                        <b>Matières</b>
+                                    </td>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                        <b>Notes</b>
+                                    </td>
+                                </tr>
+                            </table>
+                            <br/>
+                            <br/>
+                        </p>
+                        <p align="right" style="padding-right: 50px">
+                            fait le
+                            <span t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"></span>
+                            <br/>
+                        </p>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

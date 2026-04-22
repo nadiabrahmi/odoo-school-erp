@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="payment_type_list_view">
+            <field name="name">List des types de paiements</field>
+            <field name="model">reglements.paiement_type</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="payment_type_form_view">
+            <field name="name">Type de paiement</field>
+            <field name="model">reglements.paiement_type</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name" placeholder="e.g chèque"/>
+                        </group>
+                        <notebook>
+                            <page string="Paiementst">
+                                <field name="paiements_ids"/>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="payment_type_action_window">
+            <field name="name">List des types de paiements</field>
+            <field name="res_model">reglements.paiement_type</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <!--        List view -->
+        <record model="ir.ui.view" id="paiement_list_view">
+            <field name="name">List des paiements</field>
+            <field name="model">reglements.paiement</field>
+            <field name="arch" type="xml">
+                <tree decoration-success="state == 'l3'" decoration-danger="state == 'l2'" create="false">
+                    <field name="inscription_id"/>
+                    <field name="mois_id"/>
+                    <field name="numero"/>
+                    <field name="date_payement"/>
+                    <field name="type"/>
+                    <field name="Montant_remise" sum="Montant Total"/>
+                    <field name="paye" sum="total"/>
+                    <field name="reste" sum="total reste"/>
+                    <field name="state"/>
+                </tree>
+            </field>
+        </record>
+        <!--        pour incrementer le champ numéro automatiquement-->
+        <record id="increment_field_sequence" model="ir.sequence">
+            <field name="name">Incrementation</field>
+            <field name="code">increment_your_field</field>
+            <field name="prefix"></field>
+            <field name="padding">7</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <!--      view graph  -->
+        <record model="ir.ui.view" id="view_paiement_graph">
+            <field name="name">reglements.paiement.graph</field>
+            <field name="model">reglements.paiement</field>
+            <field name="arch" type="xml">
+                <graph string="Paiements">
+                    <field name="mois_id" type="col"/>
+                    <field name="Montant_remise" type="measure"/>
+                </graph>
+            </field>
+        </record>
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="paiement_form_view">
+            <field name="name">Paiement</field>
+            <field name="model">reglements.paiement</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+                        <field name="state" widget="statusbar" nolabel="1"></field>
+                    </header>
+                    <sheet>
+                        <h1 align="center">Suivi de paiement</h1>
+                        <group>
+                            <field name="reglement_id"/>
+                            <field name="inscription_id" string="Elève"/>
+                        </group>
+                        <notebook>
+                            <page string="Informations Paiement">
+                                <group>
+                                    <group string="Paiement">
+                                        <field name="mois_id"/>
+                                        <field name="numero"/>
+                                        <field name="date_payement"/>
+                                        <field name="payment_id"/>
+                                        <field name="date_due"/>
+                                        <field name="periode" invisible="1"/>
+                                        <field name="type" invisible="1"/>
+                                    </group>
+                                    <group string="Encaissement"
+                                           attrs="{'invisible':['|', ('type', '=', 'espèces'), ('type', '=', 'carte bancaire')]}">
+                                        <field name="compte" string="Compte à créditer"/>
+                                        <field name="numero_compte"/>
+                                        <field name="emetteur"
+                                               attrs="{'invisible':[('type', '!=', 'chèque')]}"/>
+                                        <field name="banque"/>
+                                        <!--                            <field name="numero_cheque" attrs="{'invisible':[('type', '!=', 'chèque')]}"/>-->
+                                        <field name="date_encaiss" attrs="{'invisible':[('type', '!=', 'chèque')]}"/>
+                                        <!--                            <field name="etat" widget="radio" attrs="{'invisible':[('type', '!=', 'chèque')]}"/>-->
+                                        <field name="currency_id" invisible="1"/>
+                                    </group>
+                                    <group string="Autres informations">
+                                        <field name="commentaires"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Règlement Montant">
+                                <group string="inscriptions">
+                                    <field name="is_transport"/>
+                                    <field name="bus_id" attrs="{'invisible':[('is_transport', '=', False)]}"/>
+                                    <field name="frais2" attrs="{'invisible':[('is_transport', '=', False)]}"/>
+                                    <field name="is_divert"/>
+                                    <field name="frais_divert" attrs="{'invisible':[('is_divert', '=', False)]}"/>
+                                </group>
+                                <group class="oe_subtotal_footer oe_right">
+                                    <field name="m_scolrite" widget="monetary"/>
+                                    <field name="Montant_tranp_remise"
+                                           attrs="{'invisible':[('is_transport', '=', False)]}"
+                                           widget='monetary' options="{'currency_field': 'currency_id'}"/>
+                                    <field name="Montant_remise" widget='monetary' class="oe_subtotal_footer_separator"
+                                           options="{'currency_field': 'currency_id'}"/>
+                                </group>
+                                <group>
+                                    <field name="paye"/>
+                                    <field name="reste"/>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <!--        definition recherche group by-->
+        <record id="paiement_search_view" model="ir.ui.view">
+            <field name="name">reglements.search.view</field>
+            <field name="model">reglements.paiement</field>
+            <field name="arch" type="xml">
+                <search string="reglement">
+                    <filter name="group_paiement_id" string="Mois" icon="terp-partner"
+                            context="{'group_by':'mois_id'}"/>
+                    <filter name="group_paiement_elv_id" string="Règlement" icon="terp-partner"
+                            context="{'group_by':'reglement_id'}"/>
+                    <filter name="group_by_state" string="statut" icon="terp-partner"
+                            context="{'group_by':'state'}"/>
+                </search>
+            </field>
+        </record>
+
+        <!-- completer dans le module inscription-->
+        <record id="view_insc_paiement_form_inherit" model="ir.ui.view">
+            <field name="name">inscriptions.mois.form.inherit</field>
+            <field name="model">inscriptions.mois</field>
+            <field name="inherit_id" ref="inscriptions.mois_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="/form/sheet/notebook/page[1]" position="before">
+                    <page string="List des paiements">
+                        <field name="paiements_ids"/>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        completer dans le module transport-->
+        <record id="view_trans_paiement_form_inherit" model="ir.ui.view">
+            <field name="name">transport.bus.form.inherit</field>
+            <field name="model">transport.bus</field>
+            <field name="inherit_id" ref="transport.bus_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//div[@class='oe_button_box']" position="inside">
+                    <button name="open_inscriptions" type="object"
+                            class="oe_stat_button" icon="fa-users" string="Inscriptions">
+                    </button>
+                </xpath>
+            </field>
+        </record>
+
+        <!--        actions-->
+        <record model="ir.actions.act_window" id="paiement_action_window">
+            <field name="name">List des paiements</field>
+            <field name="res_model">reglements.paiement</field>
+            <field name="view_mode">graph,tree,form</field>
+            <field name="context">{"search_default_group_by_state" : True,}</field>
+        </record>
+
+        <!--        menu items-->
+        <menuitem name="Configuration" id="reglement_conf_cat" parent="reglements.menu_root" sequence="3"/>
+
+        <menuitem name="List des types de paiement" id="reglement_pym_type_list" parent="reglement_conf_cat"
+                  action="payment_type_action_window" sequence="1"/>
+        <menuitem name="List des paiements" id="reglement_pym_list" parent="reglement_conf_cat"
+                  action="paiement_action_window" sequence="0"/>
+    </data>
+</odoo>

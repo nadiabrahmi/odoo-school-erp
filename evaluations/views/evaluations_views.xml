@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+        <record model="ir.ui.view" id="evaluation_list_view">
+            <field name="name">List des évaluations</field>
+            <field name="model">evaluations.evaluation</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="num"/>
+                    <field name="date"/>
+                    <field name="annee_scolaire_id"/>
+                    <field name="semestre_id"/>
+                    <field name="niveau" invisible="1"/>
+                    <field name="classe"/>
+                    <field name="groupe"/>
+                    <field name="filiere" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                    <field name="matiere_id"/>
+                </tree>
+            </field>
+        </record>
+        <record id="eval_search_view" model="ir.ui.view">
+            <field name="name">evaluation.search.view</field>
+            <field name="model">evaluations.evaluation</field>
+            <field name="arch" type="xml">
+                <search string="Evaluation">
+                    <filter name="group_eva_id" string="Année scolaire" icon="terp-partner"
+                            context="{'group_by':'annee_scolaire_id'}"/>
+                    <filter name="group_evaluation_id" string="Semestre" icon="terp-partner"
+                            context="{'group_by':'semestre_id'}"/>
+                    <filter name="group_by_classe" string="classe" icon="terp-partner"
+                            context="{'group_by':'classe'}"/>
+                    <filter name="group_by_matiere" string="Matière" icon="terp-partner"
+                            context="{'group_by':'matiere_id'}"/>
+                </search>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="evaluation_form_view">
+            <field name="name">Evaluation</field>
+            <field name="model">evaluations.evaluation</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_button_box">
+                            <button name="open_notes" type="object"
+                                    class="oe_stat_button" icon="fa-pencil-square" string="Notes">
+                            </button>
+                        </div>
+                        <h1>Evaluation</h1>
+                        <group>
+                            <field name="date"/>
+                            <field name="num"/>
+                            <field name="duree" widget="float_time"/>
+                        </group>
+                        <group string="Information d'évaluation">
+                            <group>
+                                <field name="annee_scolaire_id"/>
+                                <field name="semestre_id"/>
+                                <field name="niveau_id"/>
+                                <field name="niveau" invisible="1"/>
+                                <field name="classe"/>
+                            </group>
+                            <group>
+                                <field name="filiere" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                                <field name="groupe"/>
+                                <field name="matiere_id"/>
+                                <field name="unite_id" string="Unité"/>
+                                <field name="coefficient"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="List des notes">
+                                <field name="notes_ids" nolabel="1" colspan="4">
+                                    <tree string="Notes" editable="top">
+                                        <field name="type"/>
+                                        <field name="eleve_id"/>
+                                        <field name="note"/>
+                                        <field name="matiere_id"/>
+                                        <field name="classe_id"/>
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="unite_list_view">
+            <field name="name">List des unités</field>
+            <field name="model">evaluations.unite</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="niveau_id"/>
+                    <field name="matiere_id"/>
+                </tree>
+            </field>
+        </record>
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="unite_form_view">
+            <field name="name">Unité de matière</field>
+            <field name="model">evaluations.unite</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <h1>Unité de Matière</h1>
+                        <group>
+                            <field name="name"/>
+                            <field name="niveau_id"/>
+                            <field name="matiere_id"/>
+                        </group>
+                        <notebook>
+                            <page>
+                                <field name="evaluations_ids"/>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="view_groupe_form_inherit" model="ir.ui.view">
+            <field name="name">inscriptions.groupe.form.inherit</field>
+            <field name="model">inscriptions.groupe</field>
+            <field name="inherit_id" ref="inscriptions.groupe_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//div[@class='oe_button_box']" position="inside">
+                    <button name="open_evaluation" type="object"
+                            class="oe_stat_button" icon="fa-briefcase" string="Evaluations">
+                    </button>
+                </xpath>
+            </field>
+        </record>
+        <record id="view_semestre_form_inherit" model="ir.ui.view">
+            <field name="name">inscriptions.semsetre.form.inherit</field>
+            <field name="model">inscriptions.semsetre</field>
+            <field name="inherit_id" ref="inscriptions.semestre_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="/form/sheet/notebook" position="inside">
+                    <page string="List des évaluations">
+                        <field name="evaluations_ids"></field>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+        <record model="ir.actions.act_window" id="evaluation_action_window">
+            <field name="name">List des évaluations</field>
+            <field name="res_model">evaluations.evaluation</field>
+            <field name="context">{"search_default_group_by_classe" : True,"search_default_group_by_matiere" : True,}
+            </field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <record model="ir.actions.act_window" id="unite_action_window">
+            <field name="name">List des unités</field>
+            <field name="res_model">evaluations.unite</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <!-- Top menu item -->
+        <menuitem name="Evaluations" id="evaluations.menu_root"/>
+
+        <!-- menu categories -->
+
+        <menuitem name="Evaluation" id="evaluation_eval_cat" parent="evaluations.menu_root"/>
+        <menuitem name="List des évaluations" id="evaluations_evalu_list" parent="evaluation_eval_cat"
+                  action="evaluation_action_window"/>
+        <menuitem name="List des unités de matières" id="evaluations_categorie_list" parent="evaluation_eval_cat"
+                  action="unite_action_window"/>
+        <!--        <menuitem name="List des Filières" id="inscriptions_filieres_list" parent="inscriptions_matiere_cat"-->
+        <!--                  action="filiere_action_window"/>-->
+        <!--        <menuitem name="List des evaluation" id="inscriptions_evaluation_list" parent="inscriptions_matiere_cat"-->
+        <!--                          action="evaluation_action_window"/>-->
+    </data>
+</odoo>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+<!--    fom view-->
+    <record id='transport_model_view_form' model='ir.ui.view'>
+        <field name="name">model</field>
+        <field name="model">transport.modele</field>
+        <field name="arch" type="xml">
+            <form string="Model">
+                <sheet>
+                    <field name="image" widget='image' class="oe_avatar"/>
+                    <div class="oe_title">
+                        <label for="name" class="oe_edit_only"/>
+                        <h1>
+                            <field name="name" placeholder="e.g. Model S"/>
+                        </h1>
+                        <label for="brand_id" class="oe_edit_only"/>
+                        <h2>
+                            <field name="brand_id" placeholder="e.g. Mercedes"/>
+                        </h2>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+<!-- list view-->
+    <record id='transport_model_view_tree' model='ir.ui.view'>
+        <field name="name">List des models</field>
+        <field name="model">transport.modele</field>
+        <field name="arch" type="xml">
+            <tree string="Models">
+                <field name="brand_id"/>
+                <field name="name"/>
+            </tree>
+        </field>
+    </record>
+<!-- recherche using group by-->
+    <record id='transport_model_view_search' model='ir.ui.view'>
+        <field name="name">transport.modele.search</field>
+        <field name="model">transport.modele</field>
+        <field name="arch" type="xml">
+            <search string="Vehicles costs">
+                <field name="brand_id"/>
+                <group expand="1" string="Group By">
+                    <filter name="groupby_brand" context="{'group_by' : 'brand_id'}" string="Marque"/>
+                </group>
+            </search>
+        </field>
+    </record>
+<!--actions-->
+    <record id='transport_model_action' model='ir.actions.act_window'>
+        <field name="name">List des models</field>
+        <field name="res_model">transport.modele</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">tree,form</field>
+        <field name="context">{"search_default_groupby_brand" : True,}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Créer un nouveu model
+            </p>
+            <p>
+                Vous pouvez créer des models (e.g. A3, A4) pour chaque marque (Mercedes).
+            </p>
+        </field>
+    </record>
+<!-- list view   -->
+    <record id='transport_modele_brand_view_tree' model='ir.ui.view'>
+        <field name="name">List des marques</field>
+        <field name="model">transport.modele.brand</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+            </tree>
+        </field>
+    </record>
+<!--form view-->
+    <record id='transport_modele_brand_view_form' model='ir.ui.view'>
+        <field name="name">Marque</field>
+        <field name="model">transport.modele.brand</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="image" widget="image" class="oe_avatar"/>
+                        <label for="name" class="oe_edit_only"/>
+                        <h1>
+                            <field name="name"/>
+                        </h1>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+<!--action-->
+    <record id='transport_model_brand_action' model='ir.actions.act_window'>
+        <field name="name">List des marques</field>
+        <field name="res_model">transport.modele.brand</field>
+        <field name="view_type">form</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Créer un nouveau marque
+            </p>
+        </field>
+    </record>
+<!-- menu items-->
+    <menuitem name="Configuration" parent="transport.menu_root" id="transport_configuration"/>
+
+    <menuitem name="Models" parent="transport_configuration" id="transport_model_cat"
+              action="transport_model_action"/>
+    <menuitem name="Marques" parent="transport_configuration" id="transport_brand_cat"
+              action="transport_model_brand_action"/>
+</odoo>

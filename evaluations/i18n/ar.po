@@ -1,0 +1,468 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* evaluations
+#
+msgid ""
+msgstr "التقييم"
+"Project-Id-Version: Odoo Server 12.0-20210218\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-07-28 14:03+0000\n"
+"PO-Revision-Date: 2021-07-28 14:03+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__annee_scolaire_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__annee_scolaire_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__annee_scolaire_id
+msgid "Annee Scolaire"
+msgstr "السنة الدراسية"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.examen_search_view
+msgid "Année"
+msgstr "السنة الدراسية"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.eval_search_view
+msgid "Année scolaire"
+msgstr "السنة الدراسية"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__classe
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__classe
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__classe_id
+#: model_terms:ir.ui.view,arch_db:evaluations.note_search_view
+msgid "Classe"
+msgstr "القسم"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__coefficient
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__coefficient
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__coef_exam
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__coefficient
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__coefficient
+msgid "Coefficient"
+msgstr "المعامل"
+
+#. module: evaluations
+#: model:ir.ui.menu,name:evaluations.evaluation_conf_cat
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: evaluations
+#: selection:evaluations.note,type:0
+msgid "Contrôle continu"
+msgstr "المراقبة المستمرة"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.note_form_view
+msgid "Create résult"
+msgstr "انشئ نتيجة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__create_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__create_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen_type__create_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__create_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__create_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__create_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__create_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen_type__create_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__create_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__create_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__display_name
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__display_name
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen_type__display_name
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__display_name
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__display_name
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__duree
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__duree
+msgid "Durée"
+msgstr "المدة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__eleve_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__eleve_id
+msgid "Eleve"
+msgstr "التلميذ"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.note_search_view
+#: model_terms:ir.ui.view,arch_db:evaluations.resultat_search_view
+msgid "Elève"
+msgstr "التلميذ"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__evaluation_id
+#: model:ir.ui.menu,name:evaluations.evaluation_eval_cat
+#: model_terms:ir.ui.view,arch_db:evaluations.eval_search_view
+#: model_terms:ir.ui.view,arch_db:evaluations.evaluation_form_view
+#: model_terms:ir.ui.view,arch_db:evaluations.examen_search_view
+msgid "Evaluation"
+msgstr "تقييم"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__evaluations_ids
+#: model:ir.model.fields,field_description:evaluations.field_inscriptions_semsetre__evaluations_ids
+#: model:ir.ui.menu,name:evaluations.menu_root
+#: model_terms:ir.ui.view,arch_db:evaluations.view_groupe_form_inherit
+msgid "Evaluations"
+msgstr "التقييمات"
+
+#. module: evaluations
+#: selection:evaluations.note,type:0
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__examen_id
+msgid "Examen"
+msgstr "امتحان"
+
+#. module: evaluations
+#: model:ir.ui.menu,name:evaluations.evaluations_exam_cat
+msgid "Examens"
+msgstr "الامتحانات"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__filiere
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__filiere
+msgid "Filiere"
+msgstr "الشعبة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__groupe
+msgid "Groupe"
+msgstr "المجموعة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen_type__id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.evaluation_form_view
+msgid "Information d'évaluation"
+msgstr "معلومات عن التقييم"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation____last_update
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen____last_update
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen_type____last_update
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note____last_update
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat____last_update
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite____last_update
+msgid "Last Modified on"
+msgstr "آخر تعديل في"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__write_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__write_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen_type__write_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__write_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__write_uid
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__write_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__write_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen_type__write_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__write_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__write_date
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: evaluations
+#: model:ir.actions.act_window,name:evaluations.note_action_window
+msgid "List des Notes"
+msgstr "قائمة النقط"
+
+#. module: evaluations
+#: model:ir.actions.act_window,name:evaluations.examens_action_window
+#: model:ir.ui.menu,name:evaluations.evaluations_examen_list
+msgid "List des examens"
+msgstr "قائمة الامتحانات"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.evaluation_form_view
+#: model_terms:ir.ui.view,arch_db:evaluations.examen_form_view
+msgid "List des notes"
+msgstr "قائمة النقط"
+
+#. module: evaluations
+#: model:ir.actions.act_window,name:evaluations.resultat_action_window
+#: model:ir.ui.menu,name:evaluations.resultats_list
+msgid "List des résultats"
+msgstr "قائمة النتائج"
+
+#. module: evaluations
+#: model:ir.actions.act_window,name:evaluations.exam_type_action_window
+#: model:ir.ui.menu,name:evaluations.evaluations_type_exam_list
+msgid "List des types d'examens"
+msgstr "قائمة انواع الامتحانات"
+
+#. module: evaluations
+#: model:ir.actions.act_window,name:evaluations.unite_action_window
+msgid "List des unités"
+msgstr "قائمة الوحدات"
+
+#. module: evaluations
+#: model:ir.ui.menu,name:evaluations.evaluations_categorie_list
+msgid "List des unités de matières"
+msgstr "قائمة وحدات المواد"
+
+#. module: evaluations
+#: model:ir.actions.act_window,name:evaluations.evaluation_action_window
+#: model:ir.ui.menu,name:evaluations.evaluations_evalu_list
+#: model_terms:ir.ui.view,arch_db:evaluations.view_semestre_form_inherit
+msgid "List des évaluations"
+msgstr "قائمة التقييمات"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__matiere_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__matiere_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__matiere_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__matiere_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__matiere_id
+msgid "Matiere"
+msgstr "المادة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__matieres_ids
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__matieres_ids2
+msgid "Matieres"
+msgstr "المواد الدراسية"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.eval_search_view
+#: model_terms:ir.ui.view,arch_db:evaluations.resultat_search_view
+msgid "Matière"
+msgstr "المادة الدراسية"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__niveau_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__niveau_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__niveau_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__niveau_id
+msgid "Niveau"
+msgstr "المستوى"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__matiere
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__niveau
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__niveau
+msgid "Nom"
+msgstr "الاسم"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__note
+#: model_terms:ir.ui.view,arch_db:evaluations.note_form_view
+#: model_terms:ir.ui.view,arch_db:evaluations.note_search_view
+msgid "Note"
+msgstr "النقطة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__note_coefficient
+msgid "Note Coefficient"
+msgstr "نقطة * المعامل"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__note_final
+msgid "Note Final"
+msgstr "النقطة النهائية"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__note_coefficient
+msgid "Note avec Coefficient"
+msgstr "النقطة * المعامل"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__notes_ids
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__notes_ids
+#: model:ir.model.fields,field_description:evaluations.field_inscriptions_inscription__notes_ids
+#: model_terms:ir.ui.view,arch_db:evaluations.evaluation_form_view
+#: model_terms:ir.ui.view,arch_db:evaluations.examen_form_view
+#: model_terms:ir.ui.view,arch_db:evaluations.view_insc_form_inherit
+msgid "Notes"
+msgstr "النقط"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__num
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__numero
+msgid "Numéro"
+msgstr "رقم"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__remarque
+msgid "Remarques"
+msgstr "ملاحظات"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.report_bulletin
+#: model_terms:ir.ui.view,arch_db:evaluations.report_bulletin2
+msgid "Resultat final"
+msgstr "النتيجة النهائية"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_inscriptions_inscription__resultats_ids
+msgid "Resultats"
+msgstr "النتائج"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.resultat_search_view
+msgid "Résultats"
+msgstr "النتائج"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__semestre_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__semestre
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_resultat__semestre_id
+#: model_terms:ir.ui.view,arch_db:evaluations.eval_search_view
+#: model_terms:ir.ui.view,arch_db:evaluations.resultat_search_view
+msgid "Semestre"
+msgstr "الدورة"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.report_bulletin
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.report_bulletin2
+msgid "Total des notes"
+msgstr "مجموع النقط"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen__type_id
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_note__type
+#: model_terms:ir.ui.view,arch_db:evaluations.examen_search_view
+msgid "Type"
+msgstr "النوع"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_examen_type__nom
+msgid "Type d'examen"
+msgstr "نوع الامتحان"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_evaluation__unite_id
+msgid "Unite"
+msgstr "الوحدة"
+
+#. module: evaluations
+#: model:ir.model.fields,field_description:evaluations.field_evaluations_unite__name
+#: model_terms:ir.ui.view,arch_db:evaluations.evaluation_form_view
+msgid "Unité"
+msgstr "الوحدة"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.unite_form_view
+msgid "Unité de Matière"
+msgstr "وحدة المادة"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.eval_search_view
+#: model_terms:ir.ui.view,arch_db:evaluations.examen_search_view
+msgid "classe"
+msgstr "قسم"
+
+#. module: evaluations
+#: model_terms:ir.ui.view,arch_db:evaluations.type_exam_form_view
+msgid "e.g Examen National"
+msgstr "مثال امتحان وطني"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_evaluations_categorie
+msgid "evaluations.categorie"
+msgstr "فئة"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_evaluations_evaluation
+msgid "evaluations.evaluation"
+msgstr "تقييم"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_evaluations_examen
+msgid "evaluations.examen"
+msgstr "امتحان"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_evaluations_examen_type
+msgid "evaluations.examen.type"
+msgstr "نوع الامتحان"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_evaluations_note
+msgid "evaluations.note"
+msgstr "نقط"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_evaluations_resultat
+msgid "evaluations.resultat"
+msgstr "النتيجة"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_evaluations_unite
+msgid "evaluations.unite"
+msgstr "الوحدة"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_inscriptions_groupe
+msgid "inscriptions.groupe"
+msgstr "المجموعة"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_inscriptions_inscription
+msgid "inscriptions.inscription"
+msgstr "التسجيل"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_inscriptions_matieres
+msgid "inscriptions.matieres"
+msgstr "المواد الدراسية"
+
+#. module: evaluations
+#: model:ir.model,name:evaluations.model_inscriptions_semsetre
+msgid "inscriptions.semsetre"
+msgstr "الدورة"
+
+#. module: evaluations
+#: sql_constraint:evaluations.note:0
+msgid "vous avez déjà noté cette élève dans cette évaluation"
+msgstr "سبق ان تم تنقيط هذا التلميذ في هذا الفرض"
+
+#. module: evaluations
+#: sql_constraint:evaluations.resultat:0
+msgid "vous avez déjà évaluer cette élève dans cette matière"
+msgstr "سبق ان تم تقييم هذا التلميذ في هذه المادة"
+

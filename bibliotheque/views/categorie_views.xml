@@ -1,0 +1,103 @@
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="categorie_list_view">
+            <field name="name">List des catégories</field>
+            <field name="model">bibliotheque.categorie</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="code"/>
+                    <field name="nb_livre"/>
+                </tree>
+            </field>
+        </record>
+
+        <!--   form view-->
+        <record model="ir.ui.view" id="categorie_form_view">
+            <field name="name">Catégorie Form</field>
+            <field name="model">bibliotheque.categorie</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_button_box name">
+                            <button name="open_livres" type="object"
+                                    class="oe_stat_button" icon="fa-book" string="Livres">
+                            </button>
+                        </div>
+                        <field name="photo" widget="image" class="oe_avatar"
+                               options='{"preview_image": "photo"}'/>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="name" placeholder="nom categorie"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <field name="code"/>
+                            <field name="nb_livre"/>
+                            <field name="description"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+<!--        view kanban-->
+        <record id="category_view_kanban" model="ir.ui.view">
+            <field name="name">bibliotheque.categorie.kanban</field>
+            <field name="model">bibliotheque.categorie</field>
+            <field name="arch" type="xml">
+                <kanban class="o_kanban_mobile" create="true">
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_content oe_kanban_global_click">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <field name="photo" widget="image" class="oe_avatar"
+                                               options='{"preview_image": "photo", "size": [80, 80]}}'/>
+                                    </div>
+                                    <div class="col-4">
+                                        <p>
+                                            <strong>
+                                                <field name="name"/>
+                                                <field name="code"/>
+                                            </strong>
+                                        </p>
+                                        <p>
+                                            <field name="nb_livre"/>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+        <record model="ir.actions.act_window" id="categorie_action_window">
+            <field name="name">List des categories</field>
+            <field name="res_model">bibliotheque.categorie</field>
+            <field name="view_mode">kanban,tree,form</field>
+        </record>
+        <record model="ir.actions.act_window" id="bibcaire_action_window">
+            <field name="name">List des bibliothecaires</field>
+            <field name="res_model">hr.employee</field>
+            <field name="domain">[('job_title','=', 'Bibliothécaire')]</field>
+            <field name="view_mode">kanban,tree,form</field>
+        </record>
+
+        <!-- Top menu item -->
+
+        <menuitem name="Bibliothèque" id="bibliotheque.menu_root"/>
+
+        <!-- menu categories -->
+
+        <menuitem name="catégories" id="categorie_menu_cat" parent="bibliotheque.menu_root" sequence="0"/>
+        <menuitem name="List des categories" id="categorie_list" parent="categorie_menu_cat"
+                  action="categorie_action_window"/>
+        <menuitem name="List des bibliothécaires" id="biblithcares_list" parent="categorie_menu_cat"
+                  action="bibcaire_action_window"/>
+    </data>
+</odoo>

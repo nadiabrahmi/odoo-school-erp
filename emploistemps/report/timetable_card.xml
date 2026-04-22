@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_timetable">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h1>Emplois du temps</h1>
+                        <div class="oe_structure"/>
+                        <br/>
+                        <br/>
+                        <div class="row" align="center">
+                            <table width="100%" style="border: 2px solid black;">
+                                <tr>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                        <b>Année scolaire</b>
+                                    </td>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                        <b>Niveau</b>
+                                    </td>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                        <b>classe</b>
+                                    </td>
+                                    <t t-if="o.niveau == 'Lycée'">
+                                        <td width="25%" align="center"
+                                            style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                            <b>Filière</b>
+                                        </td>
+                                    </t>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                        <b>Groupe</b>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                        <span t-field="o.annee_scolaire_id.annee"></span>
+                                    </td>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                        <span t-field="o.niveau"></span>
+                                    </td>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                        <span t-field="o.classe_id.name"></span>
+                                    </td>
+                                    <t t-if="o.niveau == 'Lycée'">
+                                        <td width="25%" align="center"
+                                            style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                            <span t-field="o.filiere_id.fil_name"></span>
+                                        </td>
+                                    </t>
+                                    <td width="25%" align="center"
+                                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                        <span t-field="o.group"></span>
+                                    </td>
+                                </tr>
+                                <tr style="border: 0px;">
+                                    <td colspan="4" style="border: 0px;">
+                                        <t>
+                                            <br/>
+                                            <table width="100%" style="border: 0px;">
+                                                <tr style="border: 0px;">
+                                                    <td width="15%" align="center"
+                                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                                        <b>Time</b>
+                                                    </td>
+                                                    <td align="center" width="14.16%"
+                                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                                        <b>Lundi</b>
+                                                    </td>
+                                                    <td align="center" width="14.16%"
+                                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                                        <b>Mardi</b>
+                                                    </td>
+                                                    <td align="center" width="14.16%"
+                                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                                        <b>Mercredi</b>
+                                                    </td>
+                                                    <td align="center" width="14.16%"
+                                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                                        <b>Jeudi</b>
+                                                    </td>
+                                                    <td align="center" width="14.16%"
+                                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                                        <b>Vendredi</b>
+                                                    </td>
+                                                    <td align="center" width="14.16%"
+                                                        style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                                        <b>Samedi</b>
+                                                    </td>
+                                                </tr>
+                                                <t t-foreach="get_timetable(o)" t-as="t">
+                                                    <tr>
+                                                        <td align="center" width="15%"
+                                                            style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                                            <span t-esc="'{0:,.2f}'.format(t['start'])"></span>
+                                                            <span>-</span>
+                                                            <span t-esc="'{0:,.2f}'.format(t['end_time'])"></span>
+                                                        </td>
+                                                        <td align="center" width="14.16%"
+                                                            style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                                            <span t-esc="t.get('Lundi')"></span>
+                                                        </td>
+                                                        <td align="center" width="14.16%"
+                                                            style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                                            <span t-esc="t.get('Mardi')"></span>
+                                                        </td>
+                                                        <td align="center" width="14.16%"
+                                                            style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                                            <span t-esc="t.get('Mercredi')"></span>
+                                                        </td>
+                                                        <td align="center" width="14.16%"
+                                                            style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                                            <span t-esc="t.get('Jeudi')"></span>
+                                                        </td>
+                                                        <td align="center" width="14.16%"
+                                                            style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                                            <span t-esc="t.get('Vendredi')"></span>
+                                                        </td>
+                                                        <td align="center" width="14.16%"
+                                                            style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                                            <span t-esc="t.get('Samedi')"></span>
+                                                        </td>
+                                                    </tr>
+                                                </t>
+                                            </table>
+                                        </t>
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

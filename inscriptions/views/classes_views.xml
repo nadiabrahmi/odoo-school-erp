@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="classes_list_view">
+            <field name="name">List des classes</field>
+            <field name="model">inscriptions.classe</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="niveau_id"/>
+                    <field name="niveau" invisible="1"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="classes_form_view">
+            <field name="name">Classe </field>
+            <field name="model">inscriptions.classe</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_button_box name">
+                            <button name="open_groupes" type="object" attrs="{'invisible':[('niveau', '=', 'Lycée')]}"
+                                    class="oe_stat_button" icon="fa-sitemap" string="Groupes">
+                            </button>
+                            <button name="open_filieres" type="object" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"
+                                    class="oe_stat_button" icon="fa-list-alt" string="Filières">
+                            </button>
+                        </div>
+                        <group>
+                            <field name="name"/>
+                            <field name="code"/>
+                            <field name="niveau_id"/>
+                            <field name="niveau" invisible="1"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="frais" widget='monetary' options="{'currency_field': 'currency_id'}"/>
+                            <field name="matieres_ids" widget="many2many_tags"
+                                   attrs="{'invisible':[('niveau', '=', 'Lycée')]}"/>
+                        </group>
+                        <notebook>
+                            <page string="List des élèves">
+                                <field name="inscrptions_ids"></field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <div class="oe_chatter">
+                        <field name="message_follower_ids" widget="mail_followers"></field>
+                        <field name="message_ids" widget="mail_thread"></field>
+                    </div>
+                </form>
+            </field>
+        </record>
+        <record id="classe_search_view" model="ir.ui.view">
+            <field name="name">inscriptions.search.view</field>
+            <field name="model">inscriptions.classe</field>
+            <field name="arch" type="xml">
+                <search string="classe">
+                    <filter name="group_by_niveau" string="Niveau" icon="terp-partner"
+                            context="{'group_by':'niveau_id'}"/>
+                </search>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="classes_action_window">
+            <field name="name">List des classes</field>
+            <field name="res_model">inscriptions.classe</field>
+            <field name="view_mode">tree,form</field>
+            <field name="search_view_id" ref="classe_search_view"/>
+            <field name="context">{"search_default_group_by_niveau" : True,}</field>
+        </record>
+        <!-- Top menu item -->
+        <menuitem name="Scolarité" id="inscriptions.menu_root"/>
+
+        <!-- menu categories -->
+
+        <menuitem name="Classes" id="inscriptions_classes_cat" parent="inscriptions.menu_root"
+                  action="classes_action_window"/>
+
+
+<!--        <menuitem name="List des classes" id="inscriptions_classes_list" parent="inscriptions_classes_cat"-->
+<!--                  action="classes_action_window"/>-->
+    </data>
+</odoo>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_Bulletein2">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h3 align="center">Résultats du semestre 2</h3>
+                        <div class="oe_structure"/>
+                        <br/>
+                        <br/>
+                        <div class="row" align="left">
+                            <table>
+                                <tr>
+                                    <td>Nom et prénom :
+                                        <strong>
+                                            <t t-esc="o.eleve_id.l_name"></t>
+                                            <t></t>
+                                            <t t-esc="o.eleve_id.f_name"></t>
+                                        </strong>
+                                    </td>
+                                    <td align="right">Numéro d'inscription :
+                                        <strong>
+                                            <t t-esc="o.code"></t>
+                                        </strong>
+                                    </td>
+                                    <td align="right">Groupe
+                                        <strong>
+                                            <t t-esc="o.groupe_id.gr_name"></t>
+                                        </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Né(e) le :
+                                        <strong>
+                                            <t t-esc="o.eleve_id.date"></t>
+                                        </strong>
+                                        à:
+                                        <strong>
+                                            <t t-esc="o.eleve_id.ville"></t>
+                                        </strong>
+                                    </td>
+                                    <td align="right">Etablissement
+                                        <strong>
+                                            Ecole Ibn Sina, Oujda
+                                        </strong>
+                                    </td>
+                                    <td align="right"><span style="color: white;">ttttttt </span>
+                                        Nombre des élèves
+                                        <strong>
+                                            <t t-esc="o.groupe_id.nombre_eleves"></t>
+                                        </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Niveau:
+                                        <strong>
+                                            <t t-esc="o.niveau"></t>
+                                        </strong>
+                                    </td>
+                                    <td align="right">Classe:
+                                        <strong>
+                                            <t t-esc="o.classe_id.name"></t>
+                                        </strong>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <t t-if="o.niveau == 'Lycée'  ">
+                                            Filière :
+                                            <strong>
+                                                <t t-esc="o.filiere_id.fil_name"></t>
+                                            </strong>
+                                        </t>
+                                    </td>
+                                    <td align="right">année scolaire
+                                        <strong>
+                                            <t t-esc="o.annee"></t>
+                                        </strong>
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <br/>
+                        <br/>
+                        <table width="50%" style="border: 2px solid black;" class="s2_data" align="left">
+                            <tr>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Matières</b>
+                                </td>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Note</b>
+                                </td>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Coefficient</b>
+                                </td>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Note *CF</b>
+                                </td>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Remarques</b>
+                                </td>
+                            </tr>
+                        </table>
+                        <table width="40%" style="border: 2px solid black;padding-left: 20px" class="exam_data"
+                               align="right">
+                            <tr>
+                                <td width="25%" height="20%" align="center"
+                                    style="border: 0px solid white;">
+                                </td>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;"
+                                    colspan="3">
+                                    <b>Examen national</b>
+                                </td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Matières</b>
+                                </td>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Note/20</b>
+                                </td>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>CF</b>
+                                </td>
+                                <td width="25%" height="20%" align="center"
+                                    style="font-family: 'Helvetica';font-size: 18px;border: 2px solid black;">
+                                    <b>Note *CF</b>
+                                </td>
+                            </tr>
+                        </table>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <br/>
+                        <div style="padding-top: 200px">
+                            <p align="right" style="padding-right: 50px">
+                                fait le
+                                <span t-esc="datetime.datetime.now().strftime('%d/%m/%Y')"></span>
+                                <br/>
+                            </p>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

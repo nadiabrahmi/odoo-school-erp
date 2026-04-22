@@ -1,0 +1,616 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* reglements
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 12.0-20210218\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-08-05 11:29+0000\n"
+"PO-Revision-Date: 2021-08-05 11:29+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                                <br/>\n"
+"                                                Banque :\n"
+"                                            </strong>"
+msgstr "بنك"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                                Date d'encaissement :\n"
+"                                            </strong>"
+msgstr "تاريخ التحصيل"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                                Date d'échèance :\n"
+"                                            </strong>"
+msgstr "تاريخ الاستحقاق"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                                Emetteur :\n"
+"                                            </strong>"
+msgstr "المرسل"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Année Scolaire :\n"
+"                                        </strong>"
+msgstr "السنة الدراسية"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Date de Paiement :\n"
+"                                        </strong>"
+msgstr "تاريخ الدفع"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Elève :\n"
+"                                        </strong>"
+msgstr "التلميذ"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Frais Transport scolaire :\n"
+"                                        </strong>"
+msgstr "تكاليف النقل المدرسي"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Frais scolarité :\n"
+"                                        </strong>"
+msgstr "تكاليف الدراسة"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Mois :\n"
+"                                        </strong>"
+msgstr "الشهر"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Montant Total :\n"
+"                                        </strong>"
+msgstr "المبلغ الاجمالي"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Référence :\n"
+"                                        </strong>"
+msgstr "المرجع"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Transport scolaire :\n"
+"                                        </strong>"
+msgstr "النقل المدرسي"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "<strong>\n"
+"                                            Type de paiement :\n"
+"                                        </strong>"
+msgstr "طريقة الدفع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__annee_scolaire_id
+msgid "Annee Scolaire"
+msgstr "السنة الدراسية"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_search_view
+msgid "Année"
+msgstr "السنة الدراسية"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+msgid "Autres informations"
+msgstr "معلومات أخرى"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__banque
+msgid "Banque"
+msgstr "البنك"
+
+#. module: reglements
+#: selection:reglements.paiement,state:0
+msgid "Brouillon"
+msgstr "مسودة"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__bus_id
+msgid "Bus"
+msgstr "حافلة"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__commentaires
+msgid "Commentaires"
+msgstr "تعاليق"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__compte
+msgid "Compte Bancaire"
+msgstr "الحساب البنكي"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+msgid "Compte à créditer"
+msgstr "حساب ائتمان"
+
+#. module: reglements
+#: model:ir.ui.menu,name:reglements.reglement_conf_cat
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__create_uid
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type__create_uid
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__create_date
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type__create_date
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "DH"
+msgstr "درهما"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "DH\n"
+"                                        <br/>"
+msgstr "درهما"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__date_encaiss
+msgid "Date d'encaissement"
+msgstr "تاريخ التحصيل"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__date_due
+msgid "Date d'échéance"
+msgstr "تاريخ الاستحقاق"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__date_payement
+msgid "Date de Paiement"
+msgstr "تاريخ الدفع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__currency_id
+msgid "Devise"
+msgstr "العملة"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__display_name
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type__display_name
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__is_divert
+msgid "Divertissement"
+msgstr "ترفيه"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__eleve_id
+msgid "Eleve"
+msgstr "التلميذ"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+#: model_terms:ir.ui.view,arch_db:reglements.reg_form_view
+#: model_terms:ir.ui.view,arch_db:reglements.reg_list_view
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_search_view
+msgid "Elève"
+msgstr "التلميذ"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__emetteur
+msgid "Emetteur(chèque/Virement N°)"
+msgstr "(المرسل( صك بنكي /رقم التحويل"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+msgid "Encaissement"
+msgstr "التحصيل"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__m_scolrite
+msgid "Frais Scolarité"
+msgstr "تكاليف المدرسة"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__frais2
+msgid "Frais Transport"
+msgstr "رسوم النقل"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__frais_divert
+msgid "Frais de Divertissement"
+msgstr "تكاليف الترفيه"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__id
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type__id
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+msgid "Informations Paiement"
+msgstr "معلومات حول الدفع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__inscription_id
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__inscription_id
+msgid "Inscription"
+msgstr "التسجيل المدرسي"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.view_trans_paiement_form_inherit
+msgid "Inscriptions"
+msgstr "التسجيل المدرسي"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement____last_update
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type____last_update
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement____last_update
+msgid "Last Modified on"
+msgstr "آخر تعديل في"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__write_uid
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type__write_uid
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__write_date
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type__write_date
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_transport_bus__paiement_ids
+msgid "List des inscriptions"
+msgstr ""
+
+#. module: reglements
+#: model:ir.actions.act_window,name:reglements.paiement_action_window
+#: model:ir.ui.menu,name:reglements.reglement_pym_list
+#: model_terms:ir.ui.view,arch_db:reglements.view_insc_paiement_form_inherit
+msgid "List des paiements"
+msgstr "قائمة المدفوعات"
+
+#. module: reglements
+#: model:ir.actions.act_window,name:reglements.reglement_action_window
+msgid "List des règlements"
+msgstr "قائمة قوانين الدفع"
+
+#. module: reglements
+#: model:ir.ui.menu,name:reglements.reglement_pym_type_list
+msgid "List des types de paiement"
+msgstr "قائمة طرق الدفع"
+
+#. module: reglements
+#: model:ir.actions.act_window,name:reglements.payment_type_action_window
+msgid "List des types de paiements"
+msgstr "قائمة طرق الدفع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__mois_id
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_search_view
+msgid "Mois"
+msgstr "شهر"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__Montant_remise
+msgid "Montant Final"
+msgstr "المبلغ النهائي"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_list_view
+#: model_terms:ir.ui.view,arch_db:reglements.reg_form_view
+msgid "Montant Total"
+msgstr "المبلغ الاجمالي"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reg_form_view
+msgid "Nouveau paiement"
+msgstr "دفع جديد"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.view_insc_reg_form_inherit
+msgid "Nouvel règlement"
+msgstr "أضف قانون الدفع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__numero_compte
+msgid "Numéro(chèque/Virement N°)"
+msgstr "صك بنكي /رقم التحويل"
+
+#. module: reglements
+#: selection:reglements.paiement,state:0
+msgid "Ouvert"
+msgstr "مفتوح"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+msgid "Paiement"
+msgstr "دفع"
+
+#. module: reglements
+#: model:ir.actions.report,name:reglements.report_reglement_card
+msgid "Paiement PDF"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_inscriptions_mois__paiements_ids
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type__paiements_ids
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__paiements_ids
+#: model_terms:ir.ui.view,arch_db:reglements.reg_form_view
+msgid "Paiements"
+msgstr "المدفوعات"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.payment_type_form_view
+msgid "Paiementst"
+msgstr "المدفوعات"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__paiemet_term_id
+msgid "Paiemet Term"
+msgstr "الدفع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__payment_id
+msgid "Payment"
+msgstr "دفعة"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__paye
+#: selection:reglements.paiement,state:0
+msgid "Payé"
+msgstr "مدفوع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__periode
+msgid "Periode"
+msgstr "المدة"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__reglement_id
+msgid "Reglement"
+msgstr "قانون"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_inscriptions_anneescolaire__reglements_ids
+msgid "Reglements"
+msgstr "قوانين"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__remise_transp
+msgid "Remise"
+msgstr "خصم"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__reste
+msgid "Reste"
+msgstr "الباقي"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_search_view
+#: model_terms:ir.ui.view,arch_db:reglements.reg_form_view
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_search_view
+msgid "Règlement"
+msgstr "القانون"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+msgid "Règlement Montant"
+msgstr "المبلغ"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "Règlement et paiement"
+msgstr "قانون الدفع"
+
+#. module: reglements
+#: model:ir.ui.menu,name:reglements.menu_root
+#: model:ir.ui.menu,name:reglements.reglement_reg_cat
+#: model_terms:ir.ui.view,arch_db:reglements.view_anne_form_inherit
+#: model_terms:ir.ui.view,arch_db:reglements.view_insc_reg_form_inherit
+msgid "Règlements"
+msgstr "القوانين"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_reglement__reference
+msgid "Référence"
+msgstr "المرجع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+msgid "Suivi de paiement"
+msgstr "تتبع الدفع"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reg_form_view
+msgid "Suivi des Paiements"
+msgstr "تتبع الدفع"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__test
+msgid "Test"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__is_transport
+msgid "Transport"
+msgstr "النقل المدرسي"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__type
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement_type__name
+msgid "Type de Paiement"
+msgstr "طريقة الدفع"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.payment_type_form_view
+msgid "e.g chèque"
+msgstr ""
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.reglement_report
+msgid "fait le"
+msgstr "حرر في"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_form_view
+msgid "inscriptions"
+msgstr "التسجيل المدرسي"
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_inscriptions_anneescolaire
+msgid "inscriptions.anneescolaire"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_inscriptions_inscription
+msgid "inscriptions.inscription"
+msgstr "التسجيل"
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_inscriptions_mois
+msgid "inscriptions.mois"
+msgstr ""
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_search_view
+msgid "reglement"
+msgstr "قانون"
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_charges
+msgid "reglements.charges"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_facture
+msgid "reglements.facture"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_factureligne
+msgid "reglements.factureligne"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_month
+msgid "reglements.month"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_paiement
+msgid "reglements.paiement"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_paiement_type
+msgid "reglements.paiement_type"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_payment
+msgid "reglements.payment"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_reglement
+msgid "reglements.reglement"
+msgstr ""
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_reglements_salaires
+msgid "reglements.salaires"
+msgstr ""
+
+#. module: reglements
+#: sql_constraint:reglements.reglement:0
+msgid "réference doit etre unique"
+msgstr "مرجع غير صالح"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_search_view
+msgid "statut"
+msgstr "الحالة"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_list_view
+#: model_terms:ir.ui.view,arch_db:reglements.reg_form_view
+msgid "total"
+msgstr "المجموع"
+
+#. module: reglements
+#: model_terms:ir.ui.view,arch_db:reglements.paiement_list_view
+#: model_terms:ir.ui.view,arch_db:reglements.reg_form_view
+msgid "total reste"
+msgstr "مجموع الباقي"
+
+#. module: reglements
+#: model:ir.model.fields,field_description:reglements.field_reglements_paiement__Montant_tranp_remise
+msgid "transport Remise"
+msgstr "خصم للنقل المدرسي"
+
+#. module: reglements
+#: model:ir.model,name:reglements.model_transport_bus
+msgid "transport.bus"
+msgstr "الحافلة"
+
+#. module: reglements
+#: sql_constraint:reglements.reglement:0
+msgid "vous avez déja créer une une règlement cette année"
+msgstr "سبق انشاء قانون لهذه السنة"
+
+#. module: reglements
+#: sql_constraint:reglements.paiement:0
+msgid "vous etes déja payé ce mois!"
+msgstr "سبق دفعكم لهذا الشهر"
+

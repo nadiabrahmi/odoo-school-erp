@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+        <record model="ir.ui.view" id="bus_list_view">
+            <field name="name">List des bus</field>
+            <field name="model">transport.bus</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="model_id"/>
+                    <field name="capacite"/>
+                    <field name="license_plate"/>
+                    <field name="date_mise_service"/>
+                    <field name="frais"/>
+                    <field name="destination"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+        <record model="ir.ui.view" id="bus_form_view">
+            <field name="name">bus</field>
+            <field name="model">transport.bus</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_button_box">
+                            <button name="open_chauffeur" type="object"
+                                    class="oe_stat_button" icon="fa-male" string="Chauffeurs">
+                            </button>
+                            <button name="open_accompagnante" type="object"
+                                    class="oe_stat_button" icon="fa-female" string="Accompagnantes">
+                            </button>
+                            <button name="toggle_active" type="object" class="oe_stat_button" icon="fa-archive">
+                                <field name="active" widget="boolean_button" options='{"terminology": "archive"}'/>
+                            </button>
+                        </div>
+                        <field name="image" widget='image' class="oe_avatar"/>
+                        <div class="oe_title">
+                            <label for="model_id" class="oe_edit_only"/>
+                            <h1>
+                                <field name="model_id" placeholder="e.g. Model S"/>
+                            </h1>
+                            <label for="license_plate" class="oe_edit_only"/>
+                            <h2>
+                                <field name="license_plate" class="oe_inline" placeholder="e.g. PAE 326"/>
+                            </h2>
+                        </div>
+                        <group>
+                            <group string="Propriété général">
+                                <field name="date_mise_service"/>
+                                <field name="capacite"/>
+                                <field name="doors"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="frais" widget='monetary' options="{'currency_field': 'currency_id'}"/>
+                                <field name="destination"/>
+                            </group>
+                            <group string="Options du moteur">
+                                <field name="transmission"/>
+                                <field name="fuel_type"/>
+                                <label for="co2"/>
+                                <div class="o_row" name="co2">
+                                    <field name="co2"/>
+                                    <span>g/km</span>
+                                </div>
+                                <field name="horsepower"/>
+                                <label for="power"/>
+                                <div class="o_row">
+                                    <field name="power"/>
+                                    <span>kW</span>
+                                </div>
+                            </group>
+                        </group>
+                        <notebook>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+<!--        # completer la classe employées du module hr-->
+        <record id="view_employ_form_inherit" model="ir.ui.view">
+            <field name="name">hr.employee.form.inherit</field>
+            <field name="model">hr.employee</field>
+            <field name="inherit_id" ref="hr.view_employee_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='job_title']" position="after">
+                    <field name="bus_id" attrs="{'invisible':['&amp;',('job_title', '!=', 'Chauffeur'),
+                                                                      ('job_title', '!=', 'Accompagnantes')]}"/>
+                </xpath>
+            </field>
+        </record>
+
+<!--        view kanban-->
+        <record id="bus_view_kanban" model="ir.ui.view">
+            <field name="name">transport.bus.kanban</field>
+            <field name="model">transport.bus</field>
+            <field name="arch" type="xml">
+                <kanban class="o_kanban_mobile" create="true">
+                    <templates style="background-color:grey">
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_content oe_kanban_global_click">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <field name="image" widget="image" class="oe_avatar"
+                                               options='{"preview_image": "image", "size": [80, 80]}}'/>
+                                    </div>
+                                    <div class="col-4">
+                                        <p>
+                                            <strong>
+                                                <field name="model_id"/>
+                                            </strong>
+                                        </p>
+                                        <p>
+                                            <strong>
+                                                <field name="license_plate"/>
+                                            </strong>
+                                        </p>
+                                        <p>
+                                            <field name="date_mise_service"/>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+        <record model="ir.actions.act_window" id="t_bus_action_window">
+            <field name="name">List des bus</field>
+            <field name="res_model">transport.bus</field>
+            <field name="view_mode">kanban,tree,form</field>
+        </record>
+        <!--     Top menu item -->
+        <menuitem name="Transport Scolaire" id="transport.menu_root"/>
+
+        <!-- menu categories -->
+        <menuitem name="Bus" id="transport_bus_cat" parent="transport.menu_root"
+                  action="t_bus_action_window" sequence="0"/>
+    </data>
+</odoo>

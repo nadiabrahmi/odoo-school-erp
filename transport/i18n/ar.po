@@ -1,0 +1,362 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* transport
+#
+msgid ""
+msgstr "النقل المدرسي"
+"Project-Id-Version: Odoo Server 12.0-20210218\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-07-31 21:24+0000\n"
+"PO-Revision-Date: 2021-07-31 21:24+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.bus_form_view
+msgid "<span>g/km</span>"
+msgstr ""
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.bus_form_view
+msgid "<span>kW</span>"
+msgstr ""
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__accomp_ids
+msgid "Accomp"
+msgstr "المرافقات"
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.bus_form_view
+msgid "Accompagnantes"
+msgstr "المرافقات"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__destination
+msgid "Adresse de destination"
+msgstr "عنوان الوجهة"
+
+#. module: transport
+#: selection:transport.bus,transmission:0
+msgid "Automatique"
+msgstr "اوطوماتيكي"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_modele__brand_id
+msgid "Brand"
+msgstr "ماركة"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_hr_employee__bus_id
+#: model:ir.ui.menu,name:transport.transport_bus_cat
+msgid "Bus"
+msgstr "حافلة"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__chauffeurs_ids
+#: model_terms:ir.ui.view,arch_db:transport.bus_form_view
+msgid "Chauffeurs"
+msgstr "السائقون"
+
+#. module: transport
+#: model:ir.ui.menu,name:transport.transport_configuration
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__create_uid
+#: model:ir.model.fields,field_description:transport.field_transport_modele__create_uid
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__create_date
+#: model:ir.model.fields,field_description:transport.field_transport_modele__create_date
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: transport
+#: model_terms:ir.actions.act_window,help:transport.transport_model_brand_action
+msgid "Créer un nouveau marque"
+msgstr "اضف ماركة جديدة"
+
+#. module: transport
+#: model_terms:ir.actions.act_window,help:transport.transport_model_action
+msgid "Créer un nouveu model"
+msgstr "اضف موديل جديد"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__date_mise_service
+msgid "Date Mise en Service"
+msgstr "تاريخ بداية الاستخدام"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__currency_id
+msgid "Devise"
+msgstr "العملة"
+
+#. module: transport
+#: selection:transport.bus,fuel_type:0
+msgid "Diesel"
+msgstr ""
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__display_name
+#: model:ir.model.fields,field_description:transport.field_transport_modele__display_name
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: transport
+#: selection:transport.bus,fuel_type:0
+msgid "Electrique"
+msgstr ""
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__co2
+msgid "Emissions deCO2 "
+msgstr "نفث CO2"
+
+#. module: transport
+#: model:ir.model,name:transport.model_hr_employee
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__fuel_type
+msgid "Energie"
+msgstr "الطاقة"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__frais
+msgid "Frais Transport"
+msgstr "رسوم النقل"
+
+#. module: transport
+#: selection:transport.bus,fuel_type:0
+msgid "Gasoline"
+msgstr ""
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.transport_model_view_search
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__horsepower
+msgid "Horsepower"
+msgstr "قوة الحصان"
+
+#. module: transport
+#: selection:transport.bus,fuel_type:0
+msgid "Hybride"
+msgstr ""
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__id
+#: model:ir.model.fields,field_description:transport.field_transport_modele__id
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: transport
+#: selection:transport.bus,fuel_type:0
+msgid "LPG"
+msgstr ""
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus____last_update
+#: model:ir.model.fields,field_description:transport.field_transport_modele____last_update
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand____last_update
+msgid "Last Modified on"
+msgstr "آخر تعديل في"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__write_uid
+#: model:ir.model.fields,field_description:transport.field_transport_modele__write_uid
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__write_date
+#: model:ir.model.fields,field_description:transport.field_transport_modele__write_date
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__license_plate
+msgid "License Plate"
+msgstr "لوحة الترخيص"
+
+#. module: transport
+#: model:ir.actions.act_window,name:transport.t_bus_action_window
+msgid "List des bus"
+msgstr "قائمة الحافلات"
+
+#. module: transport
+#: model:ir.actions.act_window,name:transport.transport_model_brand_action
+msgid "List des marques"
+msgstr "قائمة الماركات"
+
+#. module: transport
+#: model:ir.actions.act_window,name:transport.transport_model_action
+msgid "List des models"
+msgstr "قائمة الموديلات"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__image
+#: model:ir.model.fields,field_description:transport.field_transport_modele__image
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand__image
+msgid "Logo"
+msgstr "الشعار"
+
+#. module: transport
+#: selection:transport.bus,transmission:0
+msgid "Manuel"
+msgstr "يدوي"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__brand_id
+#: model_terms:ir.ui.view,arch_db:transport.transport_model_view_search
+msgid "Marque"
+msgstr "الماركة"
+
+#. module: transport
+#: model:ir.model,name:transport.model_transport_modele_brand
+msgid "Marque de la véhicule"
+msgstr "ماركة وسيلة النقل"
+
+#. module: transport
+#: model:ir.model.fields,help:transport.field_transport_bus__brand_id
+#: model:ir.model.fields,help:transport.field_transport_modele__brand_id
+msgid "Marque du bus"
+msgstr "ماركة الحافلة"
+
+#. module: transport
+#: model:ir.ui.menu,name:transport.transport_brand_cat
+msgid "Marques"
+msgstr "الماركات"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__model_id
+#: model_terms:ir.ui.view,arch_db:transport.transport_model_view_form
+msgid "Model"
+msgstr "الموديل"
+
+#. module: transport
+#: model:ir.model,name:transport.model_transport_modele
+#: model:ir.model.fields,help:transport.field_transport_bus__model_id
+msgid "Model du bus"
+msgstr "موديل الحافلة"
+
+#. module: transport
+#: model:ir.ui.menu,name:transport.transport_model_cat
+#: model_terms:ir.ui.view,arch_db:transport.transport_model_view_tree
+msgid "Models"
+msgstr "موديلات"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_modele_brand__name
+msgid "Nom"
+msgstr "الاسم"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_modele__name
+msgid "Nom du Model"
+msgstr "اسم الموديل"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__capacite
+msgid "Nombre de places"
+msgstr "عدد الاماكن"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__doors
+#: model:ir.model.fields,help:transport.field_transport_bus__doors
+msgid "Nombre de portes"
+msgstr "عدد الابواب"
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.bus_form_view
+msgid "Options du moteur"
+msgstr "مميزات المحرك"
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.bus_form_view
+msgid "Propriété général"
+msgstr "مميزات عامة"
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__power
+msgid "Puissance"
+msgstr "القوة"
+
+#. module: transport
+#: model:ir.model.fields,help:transport.field_transport_bus__power
+msgid "Puissance dans kW de la véhicle"
+msgstr ""
+
+#. module: transport
+#: model:ir.model.fields,field_description:transport.field_transport_bus__transmission
+msgid "Transmission"
+msgstr "انتقال"
+
+#. module: transport
+#: model:ir.model.fields,help:transport.field_transport_bus__transmission
+msgid "Transmission utilisé par la véhicle"
+msgstr "الانتقال المستعمل "
+
+#. module: transport
+#: model:ir.ui.menu,name:transport.menu_root
+msgid "Transport Scolaire"
+msgstr "النقل المدرسي"
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.transport_model_view_search
+msgid "Vehicles costs"
+msgstr "تكاليف الوسيلة"
+
+#. module: transport
+#: model_terms:ir.actions.act_window,help:transport.transport_model_action
+msgid "Vous pouvez créer des models (e.g. A3, A4) pour chaque marque (Mercedes)."
+msgstr "تستطيع اضافة موديلات اخرى"
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.transport_model_view_form
+msgid "e.g. Mercedes"
+msgstr "مثال مرسيدس"
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.bus_form_view
+#: model_terms:ir.ui.view,arch_db:transport.transport_model_view_form
+msgid "e.g. Model S"
+msgstr "مثال Model S"
+
+#. module: transport
+#: model_terms:ir.ui.view,arch_db:transport.bus_form_view
+msgid "e.g. PAE 326"
+msgstr "مثال PAE 326"
+
+#. module: transport
+#: model:ir.model,name:transport.model_employees_employee
+msgid "employees.employee"
+msgstr "الموظف"
+
+#. module: transport
+#: model:ir.model,name:transport.model_transport_bus
+msgid "transport.bus"
+msgstr "الحافلة"
+

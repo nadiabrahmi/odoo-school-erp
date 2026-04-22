@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <report
+            id="report_reglement_card"
+            string="Paiement PDF"
+            model="reglements.paiement"
+            report_type="qweb-pdf"
+            name="reglements.reglement_report"
+            file="reglements.reglement_report"
+    />
+</odoo>

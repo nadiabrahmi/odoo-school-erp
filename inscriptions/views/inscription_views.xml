@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="inscription_list_view">
+            <field name="name">List des inscriptions</field>
+            <field name="model">inscriptions.inscription</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="eleve_id"/>
+                    <field name="niveau_id"/>
+                    <field name="niveau" invisible="1"/>
+                    <field name="classe_id"/>
+                    <field name="filiere_id" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                    <field name="groupe_id"/>
+                    <field name="annee_scolaire_id"/>
+                    <field name="date_inscription"/>
+                </tree>
+            </field>
+        </record>
+        <record id="inscription_search_view" model="ir.ui.view">
+            <field name="name">inscription.search</field>
+            <field name="model">inscriptions.inscription</field>
+            <field name="arch" type="xml">
+                <search string="Inscriptions">
+                    <field name="niveau_id"/>
+                    <field name="classe_id"/>
+                    <group expand="1" string="Group By">
+                        <filter name="group_by_niveau" string="Niveau" icon="terp-partner"
+                                context="{'group_by':'niveau_id'}"/>
+                        <filter name="group_by_class" string="Classe" icon="terp-partner"
+                                context="{'group_by':'classe_id'}"/>
+                    </group>
+                </search>
+            </field><!---->
+        </record>
+         <record id="increment_field_sequence" model="ir.sequence">
+            <field name="name">Field Incrementation</field>
+            <field name="code">increment_field</field>
+            <field name="prefix"></field>
+            <field name="padding">6</field>
+            <field name="company_id" eval="False"/>
+        </record>
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="inscription_form_view">
+            <field name="name">inscriptions </field>
+            <field name="model">inscriptions.inscription</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+                         <button name="nouvel_inscription" type="object" class="oe_highlight"
+                                string=" Réinscription"></button>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box">
+                        </div>
+                        <h1>Inscription</h1>
+                        <field name="photo" widget="image" class="oe_avatar" options='{"preview_image": "photo"}'/>
+                        <group>
+                            <field name="date_inscription"/>
+                            <field name="annee_scolaire_id"/>
+                            <field name="eleve_id"/>
+                            <field name="company_id"/>
+                        </group>
+                        <notebook>
+                            <page string="Informations d'Inscription">
+                                <group>
+                                    <group string="Pédagogique">
+                                        <field name="code"/>
+                                        <field name="annee" invisible="1"/>
+                                        <field name="niveau_id"/>
+                                        <field name="niveau" invisible="1"/>
+                                        <field name="classe_id"/>
+                                        <field name="filiere_id" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                                        <field name="groupe_id"/>
+                                    </group>
+                                    <group string="Tarifs">
+                                        <field name="currency_id" invisible="1"/>
+                                        <field name="divers"/>
+                                        <field name="assurance"/>
+                                        <field name="remise_inscr"/>
+                                    </group>
+                                </group>
+                                <group class="oe_subtotal_footer oe_right">
+                                    <field name="frais1"/>
+                                    <field name="Montant_inscr_remise" widget='monetary'
+                                           options="{'currency_field': 'currency_id'}"/>
+                                    <hr></hr>
+                                    <field name="Montant" widget='monetary'
+                                           options="{'currency_field': 'currency_id'}"/>
+                                </group>
+                            </page>
+                            <page string="Absence">
+                                <field name="absences_ids" nolabel="1" colspan="4">
+                                    <tree string="Absence" editable="top">
+                                        <!--                                        <field name="seance_id"/>-->
+                                        <field name="date"/>
+                                        <field name="start" widget="float_time"/>
+                                        <field name="end_time" widget="float_time"/>
+                                        <field name="motif"/>
+                                        <field name="excuse"/>
+                                    </tree>
+                                </field>
+                                <br></br>
+                                <group>
+                                    <field name="nombre_absences"/>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="inscription_view_kanban" model="ir.ui.view">
+            <field name="name">inscriptions.inscription.kanban</field>
+            <field name="model">inscriptions.inscription</field>
+            <field name="arch" type="xml">
+                <kanban class="o_kanban_mobile" create="true">
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_content oe_kanban_global_click">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <field name="photo" widget="image" class="oe_avatar"
+                                               options='{"preview_image": "photo", "size": [50, 50]}}'/>
+                                    </div>
+                                    <div class="col-4">
+                                        <p>
+                                            <strong>
+                                                <field name="eleve_id"/>
+                                            </strong>
+                                        </p>
+                                        <p>
+                                            <strong>Groupe :</strong>
+                                            <field name="groupe_id"/>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="inscription_action_window">
+            <field name="name">List des inscriptions</field>
+            <field name="res_model">inscriptions.inscription</field>
+            <field name="view_mode">tree,form</field>
+            <field name="context">{"search_default_group_by_niveau" : True,}</field>
+        </record>
+        <!-- Top menu item -->
+        <!--        <menuitem name="Inscription" id="inscriptions.menu_root"/>-->
+
+        <!-- menu categories -->
+
+        <!--        <menuitem name="Inscription" id="inscriptions_inscription_cat" parent="inscriptions.menu_root"/>-->
+
+        <!--        <menuitem name="List des Inscriptions" id="inscriptions_inscriptions_list" parent="inscriptions_inscription_cat"-->
+        <!--                  action="inscription_action_window"/>-->
+        <!--        <menuitem name="List des notes" id="inscriptions_note_list" parent="inscriptions_inscription_cat"-->
+        <!--                  action="note_action_window"/>-->
+        <!--        <menuitem name="List des Semestre" id="inscriptions_semestre_list" parent="inscriptions_inscription_cat"-->
+        <!--                  action="semestre_action_window"/>-->
+    </data>
+</odoo>

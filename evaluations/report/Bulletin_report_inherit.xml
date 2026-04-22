@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_bulletin" inherit_id="inscriptions.report_Bulletein">
+        <xpath expr="//table[@class='mydata_report']/tr[1]" position="after">
+            <t t-set="total" t-value="0"/>
+            <t t-set="som" t-value="0"/>
+            <t t-if="o.resultats_ids">
+                <t t-foreach="o.resultats_ids" t-as="t">
+                    <t t-if="t.semestre_id.code == 1">
+                        <tr>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.matiere_id.mat_name"></span>
+                            </td>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.note_final"></span>
+                            </td>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.coefficient"></span>
+                                <span style="color: white;">
+                                    <t t-set="som" t-value="som+t.coefficient"/>
+                                </span>
+                            </td>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.note_coefficient"></span>
+                                <span style="color: white;">
+                                    <t t-set="total" t-value="total+t.note_coefficient"/>
+                                </span>
+
+                            </td>
+                            <td width="25%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.remarque"></span>
+                            </td>
+                        </tr>
+                    </t>
+                </t>
+                <t t-set="res" t-value="1"/>
+                <tr>
+                    <td width="25%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        Total
+                    </td>
+                    <td width="25%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+
+                        <t t-esc="total"/>
+                    </td>
+<!--                </tr>-->
+                    <!--                <tr>-->
+                    <!--                    <td width="25%" align="center"-->
+                    <!--                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">Total-->
+                    <!--                        Coefficient-->
+                    <!--                    </td>-->
+                    <td width="25%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        <t t-esc="som"/>
+                    </td>
+                </tr>
+                <t t-if="som != 0 ">
+                    <t t-set="res" t-value="total/som"/>
+                </t>
+                <t t-else="som == 0 ">
+                    <t t-set="res" t-value="total"/>
+                </t>
+                <tr>
+                    <td width="25%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        Resultat final
+                    </td>
+                    <td width="25%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        <t t-esc="'%.2f'% res"/>
+                    </td>
+                </tr>
+            </t>
+        </xpath>
+    </template>
+    <template id="report_bulletin2" inherit_id="inscriptions.report_Bulletein2">
+        <xpath expr="//table[@class='s2_data']/tr[1]" position="after">
+            <t t-set="total" t-value="0"/>
+            <t t-set="som" t-value="0"/>
+            <t t-if="o.resultats_ids">
+                <t t-foreach="o.resultats_ids" t-as="t">
+                    <t t-if="t.semestre_id.code == 2">
+                        <tr>
+                            <td width="25%" height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.matiere_id.mat_name"></span>
+                            </td>
+                            <td width="25%" height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.note_final"></span>
+                            </td>
+                            <td width="25%" height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.coefficient"></span>
+                                <span style="color: white;">
+                                    <t t-set="som" t-value="som+t.coefficient"/>
+                                </span>
+                            </td>
+                            <td width="25%" height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.note_coefficient"></span>
+                                <span style="color: white;">
+                                    <t t-set="total" t-value="total+t.note_coefficient"/>
+                                </span>
+
+                            </td>
+                            <td width="25%" height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.remarque"></span>
+                            </td>
+                        </tr>
+                    </t>
+                </t>
+                <t t-set="res" t-value="1"/>
+                <tr>
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        Total des notes
+                    </td>
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+
+                        <t t-esc="total"/>
+                    </td>
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        <t t-esc="som"/>
+                    </td>
+                </tr>
+                <t t-if="som != 0 ">
+                    <t t-set="res" t-value="total/som"/>
+                </t>
+                <t t-else="som == 0 ">
+                    <t t-set="res" t-value="total"/>
+                </t>
+                <tr>
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        Resultat final
+                    </td>
+                    <td width="25%" height="20%"  align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        <t t-esc="'%.2f'% res"/>
+                    </td>
+                </tr>
+            </t>
+        </xpath>
+        <xpath expr="//table[@class='exam_data']/tr[2]" position="after">
+            <t t-set="total" t-value="0"/>
+            <t t-set="som" t-value="0"/>
+            <t t-if="o.notes_ids">
+                <t t-foreach="o.notes_ids" t-as="t">
+                    <t t-if="t.type == 'Examen'">
+                        <tr>
+                            <td width="25%" height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.matiere_id.mat_name"></span>
+                            </td>
+                            <td width="25%" height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.note"></span>
+                            </td>
+                            <td width="25%"  height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.coef_exam"></span>
+                                <span style="color: white;">
+                                    <t t-set="som" t-value="som+t.coefficient"/>
+                                </span>
+                            </td>
+                            <td width="25%" height="20%" align="center"
+                                style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                                <span t-field="t.note_coefficient"></span>
+                                <span style="color: white;">
+                                    <t t-set="total" t-value="total+t.note_coefficient"/>
+                                </span>
+                            </td>
+                        </tr>
+                    </t>
+                </t>
+                <t t-set="res" t-value="1"/>
+                <tr>
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        Total des notes
+                    </td>
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+
+                        <t t-esc="total"/>
+                    </td>
+<!--                </tr>-->
+                    <!--                <tr>-->
+                    <!--                    <td width="25%" height="20%" align="center"-->
+                    <!--                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">Total-->
+                    <!--                        Coefficient-->
+                    <!--                    </td>-->
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        <t t-esc="som"/>
+                    </td>
+                </tr>
+                <t t-if="som != 0 ">
+                    <t t-set="res" t-value="total/som"/>
+                </t>
+                <t t-else="som == 0 ">
+                    <t t-set="res" t-value="total"/>
+                </t>
+                <tr>
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        Resultat final
+                    </td>
+                    <td width="25%" height="20%" align="center"
+                        style="font-family: 'Helvetica';font-size: 16px;border: 2px solid black;">
+                        <t t-esc="'%.2f'% res"/>
+                    </td>
+                </tr>
+            </t>
+        </xpath>
+    </template>
+</odoo>

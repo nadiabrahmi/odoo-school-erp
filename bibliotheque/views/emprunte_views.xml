@@ -1,0 +1,87 @@
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="emprunte_list_view">
+            <field name="name">List des empruntes</field>
+            <field name="model">bibliotheque.emprunte</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="eleve_id"/>
+                    <field name="date_emprunte"/>
+                    <field name="livre_id"/>
+                    <field name="is_adhere"/>
+                </tree>
+            </field>
+        </record>
+        <!--   form view-->
+        <record model="ir.ui.view" id="emprunte_form_view">
+            <field name="name">emprunte Form</field>
+            <field name="model">bibliotheque.emprunte</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="eleve_id"/>
+                            <field name="date_emprunte"/>
+                            <field name="livre_id"/>
+                            <field name="categorie"/>
+                            <field name="is_adhere"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <!--        recherche group by-->
+        <record id="emprunte_search_view" model="ir.ui.view">
+            <field name="name">bibliotheque.search.view</field>
+            <field name="model">bibliotheque.emprunte</field>
+            <field name="arch" type="xml">
+                <search string="Emprunte">
+                    <filter name="group_by_livre" string="Livre" icon="terp-partner"
+                            context="{'group_by':'livre_id'}"/>
+                    <filter name="group_by_eleve" string="Elève" icon="terp-partner"
+                            context="{'group_by':'eleve_id'}"/>
+                </search>
+            </field>
+        </record>
+
+        <!--        completer dans le module inscriptions-->
+        <record id="view_eleves_form_inherit" model="ir.ui.view">
+            <field name="name">inscriptions.eleve.form.inherit</field>
+            <field name="model">inscriptions.eleve</field>
+            <field name="inherit_id" ref="inscriptions.eleve_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="/form/sheet/notebook/page[4]" position="after">
+                    <page string="Livres empruntés">
+                        <field name="emprunte_ids">
+                            <tree>
+                                <field name="livre_id"/>
+                                <field name="categorie"/>
+                                <field name="date_emprunte"/>
+                                <field name="is_adhere"/>
+                            </tree>
+                        </field>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- actions opening views on models -->
+        <record model="ir.actions.act_window" id="emprunte_action_window">
+            <field name="name">List des empruntes</field>
+            <field name="res_model">bibliotheque.emprunte</field>
+            <field name="context">{"search_default_group_by_livre" : True,}</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <!-- Top menu item -->
+
+        <menuitem name="Bibliothèque" id="bibliotheque.menu_root"/>
+
+        <!-- menu categories -->
+
+        <!--        <menuitem name="List des empruntes" id="emprunte_menu_cat" parent="bibliotheque.menu_root" sequence="3"-->
+        <!--                  action="emprunte_action_window"/>-->
+    </data>
+</odoo>

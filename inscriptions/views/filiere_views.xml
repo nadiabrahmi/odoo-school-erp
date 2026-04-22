@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="filiere_list_view">
+            <field name="name">List des filières</field>
+            <field name="model">inscriptions.filiere</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="fil_name"/>
+                    <field name="code"/>
+                    <field name="classe_id"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="filiere_form_view">
+            <field name="name">Filière </field>
+            <field name="model">inscriptions.filiere</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_button_box name">
+                            <button name="open_groupes" type="object"
+                                    class="oe_stat_button" icon="fa-sitemap" string="Groupes">
+                            </button>
+                        </div>
+                        <group>
+                            <field name="fil_name"/>
+                            <field name="code"/>
+                            <field name="niveau_id"/>
+                            <field name="niveau" invisible="1"/>
+                            <field name="classe_id"/>
+                            <field name="matieres_ids" widget="many2many_tags"/>
+                        </group>
+                        <notebook>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="filiere_action_window">
+            <field name="name">List des filières</field>
+            <field name="res_model">inscriptions.filiere</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <!-- Top menu item -->
+        <!--    <menuitem name="inscriptions" id="inscriptions.menu_root"/>-->
+
+        <!--    &lt;!&ndash; menu categories &ndash;&gt;-->
+
+        <!--    <menuitem name="Filieres" id="inscriptions_filiere_cat" parent="inscriptions.menu_root"/>-->
+
+        <!--    <menuitem name="List des Filières" id="inscriptions_filieres_list" parent="inscriptions_filiere_cat"-->
+        <!--              action="filiere_action_window"/>-->
+    </data>
+</odoo>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <report
+            id="report_eleve_card"
+            string="Eleve Label (PDF)"
+            model="inscriptions.eleve"
+            report_type="qweb-pdf"
+            name="inscriptions.report_eleve"
+            file="inscriptions.report_eleve"
+    />
+    <report
+            id="report_inscription_card"
+            string="Attestation de scolarité"
+            model="inscriptions.inscription"
+            report_type="qweb-pdf"
+            name="inscriptions.report_inscription"
+            file="inscriptions.report_inscription"
+    />
+    <report
+            id="report_relve_card"
+            string="Relevé de notes"
+            model="inscriptions.inscription"
+            report_type="qweb-pdf"
+            name="inscriptions.report_releve"
+            file="inscriptions.report_releve"
+    />
+    <report
+            id="report_bulletein_card"
+            string="Bulletin S1"
+            model="inscriptions.inscription"
+            report_type="qweb-pdf"
+            name="inscriptions.report_Bulletein"
+            file="inscriptions.report_Bulletein"
+    />
+     <report
+            id="report_bulletein_card2"
+            string="Bulletin S2"
+            model="inscriptions.inscription"
+            report_type="qweb-pdf"
+            name="inscriptions.report_Bulletein2"
+            file="inscriptions.report_Bulletein2"
+    />
+</odoo>

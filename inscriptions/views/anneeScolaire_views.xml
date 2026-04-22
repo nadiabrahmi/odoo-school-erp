@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="inscription_search_view" model="ir.ui.view">
+            <field name="name">inscription.search</field>
+            <field name="model">inscriptions.inscription</field>
+            <field name="arch" type="xml">
+                <search string="Inscriptions">
+                    <field name="niveau_id"/>
+                    <field name="classe_id"/>
+                    <group expand="1" string="Group By">
+                        <filter name="group_by_niveau" string="Niveau" icon="terp-partner"
+                                context="{'group_by':'niveau_id'}"/>
+                        <filter name="group_by_class" string="Classe" icon="terp-partner"
+                                context="{'group_by':'classe_id'}"/>
+                    </group>
+                </search>
+            </field><!---->
+        </record>
+        <!-- explicit list view definition-->
+
+        <record model="ir.ui.view" id="annee_list_view">
+            <field name="name">List des années scolaires</field>
+            <field name="model">inscriptions.anneescolaire</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="annee"/>
+                    <field name="date_start"/>
+                    <field name="date_stop"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="annee_form_view">
+            <field name="name">Année scolaire</field>
+            <field name="model">inscriptions.anneescolaire</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+                        <button name="generate_academicmonth" type="object" string="Génrer les mois"
+                                class="oe_highlight"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_button_box">
+                            <button name="open_inscriptions" type="object"
+                                    class="oe_stat_button" icon="fa-users" string="Inscriptions">
+                            </button>
+
+                        </div>
+                        <br></br>
+                        <h1>Année scolaire</h1>
+                        <group>
+                            <field name="annee"/>
+                            <field name="date_start"/>
+                            <field name="date_stop"/>
+                            <field name="current"/>
+                            <field name="num_inscriptions"/>
+                        </group>
+                        <notebook>
+                            <page string="List des mois">
+                                <field name="month_ids" nolabel="1" colspan="4"
+                                       options="{&quot;no_open&quot;: True, &quot;no_create&quot;: True}">
+                                    <tree string="Les mois">
+                                        <field name="name"/>
+                                        <field name="code"/>
+                                        <field name="date_start"/>
+                                        <field name="date_stop"/>
+                                    </tree>
+                                    <form string="Les mois">
+                                        <group col="4" colspan="4">
+                                            <field name="name" placeholder="Name"/>
+                                            <field name="code" placeholder="Code"/>
+                                            <field name="date_start" placeholder="Start Date"/>
+                                            <field name="date_stop" placeholder="Stop Date"/>
+                                            <field name="description" colspan="4" placeholder="Description"/>
+                                        </group>
+                                    </form>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="annees_view_kanban" model="ir.ui.view">
+            <field name="name">inscriptions.anneescolaire.kanban</field>
+            <field name="model">inscriptions.anneescolaire</field>
+            <field name="arch" type="xml">
+                <kanban class="o_kanban_mobile" create="true">
+                    <templates style="background-color:grey">
+                        <t t-name="kanban-box">
+                            <div t-attf-class="oe_kanban_content oe_kanban_global_click">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <p>
+                                            <strong>
+                                                <field name="annee"/>
+                                            </strong>
+                                        </p>
+                                        <p>
+                                            <strong>Date début</strong>
+                                            <field name="date_start"/>
+                                        </p>
+                                        <p>
+                                            <strong>Date fin</strong>
+                                            <field name="date_stop"/>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="container o_kanban_card_content">
+                                    <div class="row">
+                                        <div class="col-6 o_kanban_primary_left">
+                                            <button class="btn btn-primary" name="open_inscriptions"
+                                                    type="object">Inscriptions
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="annee_action_window">
+            <field name="name">List des années scolaires</field>
+            <field name="res_model">inscriptions.anneescolaire</field>
+            <field name="view_mode">kanban,tree,form</field>
+        </record>
+
+        <!--        semestre-->
+        <record model="ir.ui.view" id="semestre_list_view">
+            <field name="name">List des semestres</field>
+            <field name="model">inscriptions.semsetre</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="code"/>
+                    <field name="annee_id"/>
+                </tree>
+            </field>
+        </record>
+        <record id="semestre_search_view" model="ir.ui.view">
+            <field name="name">inscriptions.semsetre.search.view</field>
+            <field name="model">inscriptions.semsetre</field>
+            <field name="arch" type="xml">
+                <search string="Recherche par Année">
+                    <filter name="group_by_annee" string="Année scolaire" icon="terp-partner"
+                            context="{'group_by':'annee_id'}"/>
+                </search>
+            </field>
+        </record>
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="semestre_form_view">
+            <field name="name">semestre</field>
+            <field name="model">inscriptions.semsetre</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <div class="oe_title">
+                            <label for="name" class="oe_edit_only"/>
+                            <h1>
+                                <field name="name" placeholder="Première/Deuxième semestre" required="True"/>
+                            </h1>
+                        </div>
+                        <group>
+                            <field name="code" placeholder="e.g 1"/>
+                            <field name="annee_id"/>
+                        </group>
+                        <notebook>
+                            <!--                            <page string="list des Evaluations">-->
+                            <!--                                <field name="evaluations_ids"></field>-->
+                            <!--                            </page>-->
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="semestre_action_window">
+            <field name="name">List des semestres</field>
+            <field name="res_model">inscriptions.semsetre</field>
+            <field name="view_mode">tree,form</field>
+            <field name="search_view_id" ref="semestre_search_view"/>
+            <field name="context">{"search_default_group_by_annee" : True,}</field>
+        </record>
+
+        <record model="ir.ui.view" id="mois_list_view">
+            <field name="name">List des mois</field>
+            <field name="model">inscriptions.mois</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="code"/>
+                    <field name="date_start"/>
+                    <field name="date_stop"/>
+                    <field name="year_id"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="mois_form_view">
+            <field name="name">mois</field>
+            <field name="model">inscriptions.mois</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="code"/>
+                            <field name="date_start"/>
+                            <field name="date_stop"/>
+                            <field name="year_id"/>
+                            <field name="description"/>
+                        </group>
+                        <notebook>
+                            <page>
+
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="mois_search_view" model="ir.ui.view">
+            <field name="name">inscriptions.search.view</field>
+            <field name="model">inscriptions.mois</field>
+            <field name="arch" type="xml">
+                <search string="mois">
+                    <filter name="group_by_annee" string="Année" icon="terp-partner"
+                            context="{'group_by':'year_id'}"/>
+                </search>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="mois_action_window">
+            <field name="name">List des mois</field>
+            <field name="res_model">inscriptions.mois</field>
+            <field name="view_mode">tree,form</field>
+            <field name="search_view_id" ref="mois_search_view"/>
+            <field name="context">{"search_default_group_by_annee" : True,}</field>
+        </record>
+        <!--         Top menu item -->
+        <menuitem name="Scolarité" id="inscriptions.menu_root"/>
+
+        <!-- menu categories -->
+
+        <menuitem name="Années scolaires" id="inscriptions_annee_cat" parent="inscriptions.menu_root" sequence="1"
+                  action="annee_action_window"/>
+
+        <menuitem name="List des mois" id="inscriptions_mois_list" parent="inscription_configuration"
+                  action="mois_action_window"/>
+        <menuitem name="List des semestres" id="inscriptions_semestre_list" parent="inscription_configuration"
+                  action="semestre_action_window"/>
+    </data>
+</odoo>

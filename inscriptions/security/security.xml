@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record model="ir.module.category" id="module_category_school">
+            <field name="name">Gestion des écoles</field>
+            <field name="description">Category for School</field>
+        </record>
+        <record id="group_inscriptions_enseignant" model="res.groups">
+            <field name="name">Enseignant</field>
+            <field name="category_id" ref="module_category_school"/>
+        </record>
+        <record id="group_inscriptions_dirc_peda" model="res.groups">
+            <field name="name">Directeur pédagogique</field>
+            <field name="category_id" ref="module_category_school"/>
+        </record>
+        <record id="group_inscriptions_gest_adm" model="res.groups">
+            <field name="name">Gestionnaire administratif</field>
+            <field name="category_id" ref="module_category_school"/>
+        </record>
+        <record id="group_inscriptions_biblio" model="res.groups">
+            <field name="name">Bibliothécaire</field>
+            <field name="category_id" ref="module_category_school"/>
+        </record>
+        <record id="group_inscriptions_eleve" model="res.groups">
+            <field name="name">Elève</field>
+            <field name="category_id" ref="module_category_school"/>
+        </record>
+        <record id="group_inscriptions_parent" model="res.groups">
+            <field name="name">Parent</field>
+            <field name="category_id" ref="module_category_school"/>
+        </record>
+        <record id="group_inscriptions_admin" model="res.groups">
+            <field name="name">Administrateur</field>
+            <field name="category_id" ref="module_category_school"/>
+            <field name="implied_ids" eval="[(4, ref('group_inscriptions_biblio')), (4, ref('group_inscriptions_eleve')),
+            (4, ref('group_inscriptions_parent')), (4, ref('group_inscriptions_dirc_peda')),
+            (4, ref('group_inscriptions_gest_adm')), (4, ref('group_inscriptions_enseignant')),]"/>
+        </record>
+<!--
+
+ -->
+    </data>
+</odoo>

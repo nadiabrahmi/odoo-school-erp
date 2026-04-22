@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+<!--        complter dans le module inscription classe année-->
+        <record id="view_anne_form_inherit" model="ir.ui.view">
+            <field name="name">inscriptions.anneescolaire.form.inherit</field>
+            <field name="model">inscriptions.anneescolaire</field>
+            <field name="inherit_id" ref="inscriptions.annee_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//div[@class='oe_button_box']" position="inside">
+                    <button name="open_reglement" type="object"
+                            class="oe_stat_button" icon="fa-money" string="Règlements">
+                    </button>
+                </xpath>
+            </field>
+        </record>
+
+    </data>
+</odoo>

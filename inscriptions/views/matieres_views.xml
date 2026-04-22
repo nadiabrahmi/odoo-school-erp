@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="matiere_list_view">
+            <field name="name">List des Matières</field>
+            <field name="model">inscriptions.matieres</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="mat_name"/>
+                    <field name="code"/>
+                    <field name="categorie_id"/>
+                    <field name="niveau_id"/>
+                    <field name="niveau" invisible="1"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="matiere_form_view">
+            <field name="name">Matiéres </field>
+            <field name="model">inscriptions.matieres</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <h1 align="center">Matières</h1>
+                        <group>
+                            <field name="mat_name"/>
+                            <field name="code"/>
+                            <field name="categorie_id"/>
+                            <field name="niveau_id"/>
+                            <field name="niveau" invisible="1"/>
+                            <field name="classes_ids" widget="many2many_tags"/>
+                            <field name="filieres_ids" widget="many2many_tags"
+                                   attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>
+                        </group>
+                        <notebook>
+                            <page string="List des Enseignants">
+                                <field name="professeurs_ids">
+                                    <tree>
+                                        <field name="name"/>
+                                        <field name="mobile_phone" widget="phone"/>
+                                        <field name="gender"/>
+                                        <field name="birthday"/>
+                                        <field name="niveau_id"/>
+                                        <field name="matiere_id"/>
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+         <record id="matieres_search_view" model="ir.ui.view">
+            <field name="name">inscriptions.search.view</field>
+            <field name="model">inscriptions.matieres</field>
+            <field name="arch" type="xml">
+                <search string="matieres">
+                    <filter name="group_by_niveau" string="Niveau" icon="terp-partner"
+                            context="{'group_by':'niveau_id'}"/>
+                    <filter name="group_by_categorie" string="Catégorie" icon="terp-partner"
+                            context="{'group_by':'categorie_id'}"/>
+                </search>
+            </field>
+        </record>
+        <!--        categories -->
+        <record model="ir.ui.view" id="categorie_list_view">
+            <field name="name">List des catégories</field>
+            <field name="model">inscriptions.categorie</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="categorie_form_view">
+            <field name="name">catégorie Form</field>
+            <field name="model">inscriptions.categorie</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <h1 align="center">Catégorie de Matière</h1>
+                        <group>
+                            <field name="name"/>
+                        </group>
+                        <notebook>
+                            <page string="List des matières">
+                                <field name="matieres_ids"></field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="matiere_action_window">
+            <field name="name">List des Matières</field>
+            <field name="res_model">inscriptions.matieres</field>
+            <field name="search_view_id" ref="matieres_search_view"/>
+            <field name="context">{"search_default_group_by_niveau" : True,}</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <record model="ir.actions.act_window" id="categorie_action_window">
+            <field name="name">List des catégories</field>
+            <field name="res_model">inscriptions.categorie</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        <!-- Top menu item -->
+        <menuitem name="Scolarité" id="inscriptions.menu_root"/>
+
+        <!--         menu categories -->
+
+        <menuitem name="Matières" id="inscriptions_matiere_cat" parent="inscriptions.menu_root"/>
+
+        <menuitem name="List des Matières" id="inscriptions_matieres_list" parent="inscriptions_matiere_cat"
+                  action="matiere_action_window"/>
+        <menuitem name="List des filières" id="inscriptions_filieres_list" parent="inscriptions_matiere_cat"
+                  action="filiere_action_window"/>
+        <menuitem name="List des catégories" id="inscriptions_categories_list" parent="inscription_configuration"
+                  action="categorie_action_window"/>
+    </data>
+</odoo>

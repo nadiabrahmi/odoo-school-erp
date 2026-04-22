@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+
+        <record model="ir.ui.view" id="eleve_list_view">
+            <field name="name">List des élèves</field>
+            <field name="model">inscriptions.eleve</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="l_name"/>
+                    <field name="f_name"/>
+                    <field name="date"/>
+                    <field name="age"/>
+                    <field name="ville"/>
+                    <field name="cne"/>
+                    <field name="sexe"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- explicit form view definition -->
+
+        <record model="ir.ui.view" id="eleve_form_view">
+            <field name="name">Elève Form</field>
+            <field name="model">inscriptions.eleve</field>
+            <field name="arch" type="xml">
+                <form>
+                    <header>
+<!--                        <button name="nouvel_inscription" type="object" class="oe_highlight"-->
+<!--                                string="Nouvelle inscription"></button>-->
+                    </header>
+                    <sheet>
+                        <field name="photo" widget="image" class="oe_avatar" options='{"preview_image": "photo"}'/>
+                        <div class="oe_title">
+                            <h1>
+                                <field name="l_name" placeholder="nom"/>
+                            </h1>
+                            <h1>
+                                <field name="f_name" placeholder="prenom"/>
+                            </h1>
+                        </div>
+                        <notebook>
+                            <page name="public" string="Informations Générales">
+                                <group>
+                                    <group string="Information Personnelle">
+                                        <field name="date"/>
+                                        <field name="age"/>
+                                        <field name="ville"/>
+                                        <field name="cne"/>
+                                        <field name="email"/>
+                                        <field name="sexe" widget="radio"/>
+                                        <field name="parent_id"/>
+                                    </group>
+                                    <group string="Informations sur l'inscription scolaire">
+                                        <field name="remise_id" string="remise scolarité %"/>
+                                        <field name="remise_id2" string="remise transport %"/>
+                                        <field name="company_id" string="Ecole"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Santé">
+                                <group>
+                                    <group string="suivi de la santé">
+                                        <field name="etat_sanitaire"/>
+                                    </group>
+                                    <group string="Comportement">
+                                        <field name="comportement" widget="radio"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Documents">
+                                <field name="file1" filename="file1_name"/>
+                                <field name="file1_name" invisible="1"/>
+                            </page>
+                            <page string="Inscriptions">
+                                <group>
+                                    <page string="list des inscriptions">
+                                        <field name="inscriptions_ids"></field>
+                                    </page>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+        <record id="eleves_view_kanban" model="ir.ui.view">
+            <field name="name">inscriptions.eleve.kanban</field>
+            <field name="model">inscriptions.eleve</field>
+            <field name="arch" type="xml">
+                <kanban class="o_kanban_mobile" create="true">
+                    <templates style="background-color:grey">
+                        <t t-name="kanban-box">
+                            <div t-attf-class="#{kanban_color(record.color.raw_value)} oe_kanban_content oe_kanban_global_click">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <field name="color" invisible="1"/>
+                                        <field name="photo" widget="image" class="oe_avatar"
+                                               options='{"preview_image": "photo", "size": [80, 80]}}'/>
+                                    </div>
+                                    <div class="col-4">
+                                        <p>
+                                            <strong>
+                                                <field name="l_name"/>
+                                                <field name="f_name"/>
+                                            </strong>
+                                        </p>
+                                        <p>
+                                            <field name="cne"/>
+                                            <field name="age"/>
+                                        </p>
+                                        <p>
+                                            <field name="parent_id"/>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+
+        <record model="ir.actions.act_window" id="eleve_action_window">
+            <field name="name">List des élèves</field>
+            <field name="res_model">inscriptions.eleve</field>
+            <field name="view_mode">kanban,tree,form</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    create a new quotation, the first step ...
+                </p>
+            </field>
+        </record>
+        <!--        absence-->
+        <!--        <record model="ir.actions.act_window" id="absence_action_window">-->
+        <!--            <field name="name">Absence window</field>-->
+        <!--            <field name="res_model">inscriptions.absence</field>-->
+        <!--            <field name="view_mode">tree,form</field>-->
+        <!--            <field name="help" type="html">-->
+        <!--                <p class="o_view_nocontent_smiling_face">-->
+        <!--                    create a new quotation, the first step ...-->
+        <!--                </p>-->
+        <!--            </field>-->
+        <!--        </record>-->
+
+        <!--        <record model="ir.ui.view" id="absence_list_view">-->
+        <!--            <field name="name">Absence List</field>-->
+        <!--            <field name="model">inscriptions.absence</field>-->
+        <!--            <field name="arch" type="xml">-->
+        <!--                <tree>-->
+        <!--                    &lt;!&ndash;                    <field name="annee_scolaire_id"/>&ndash;&gt;-->
+        <!--                    &lt;!&ndash;                    <field name="niveau_id"/>&ndash;&gt;-->
+        <!--                    &lt;!&ndash;                    <field name="niveau" invisible="1"/>&ndash;&gt;-->
+        <!--                    &lt;!&ndash;                    <field name="classe_id"/>&ndash;&gt;-->
+        <!--                    &lt;!&ndash;                    <field name="filiere_id" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>&ndash;&gt;-->
+        <!--                    &lt;!&ndash;                    <field name="groupe_id"/>&ndash;&gt;-->
+        <!--                    <field name="inscription_id"/>-->
+        <!--&lt;!&ndash;                    <field name="seance_id"/>&ndash;&gt;-->
+        <!--                </tree>-->
+        <!--            </field>-->
+        <!--        </record>-->
+
+        <!-- explicit form view definition -->
+
+        <!--        <record model="ir.ui.view" id="absence_form_view">-->
+        <!--            <field name="name">Absence Form</field>-->
+        <!--            <field name="model">inscriptions.absence</field>-->
+        <!--            <field name="arch" type="xml">-->
+        <!--                <form>-->
+        <!--                    <sheet>-->
+        <!--                        <group>-->
+        <!--                            &lt;!&ndash;                            <field name="annee_scolaire_id"/>&ndash;&gt;-->
+        <!--                            &lt;!&ndash;                            <field name="niveau_id"/>&ndash;&gt;-->
+        <!--                            &lt;!&ndash;                            <field name="niveau" invisible="1"/>&ndash;&gt;-->
+        <!--                            &lt;!&ndash;                            <field name="classe_id"/>&ndash;&gt;-->
+        <!--                            &lt;!&ndash;                            <field name="filiere_id" attrs="{'invisible':[('niveau', '!=', 'Lycée')]}"/>&ndash;&gt;-->
+        <!--                            &lt;!&ndash;                            <field name="groupe_id"/>&ndash;&gt;-->
+        <!--                            <field name="inscription_id"/>-->
+        <!--&lt;!&ndash;                            <field name="seance_id"/>&ndash;&gt;-->
+        <!--                        </group>-->
+        <!--                    </sheet>-->
+        <!--                </form>-->
+        <!--            </field>-->
+        <!--        </record>-->
+
+        <!--        &lt;!&ndash; Top menu item &ndash;&gt;-->
+        <menuitem name="Scolarité" id="inscriptions.menu_root"/>
+
+        <!-- menu categories -->
+
+        <menuitem name="Elèves" id="eleves_eleve_cat" parent="inscriptions.menu_root" sequence="0"/>
+
+        <menuitem name="List des élèves" id="Eleves_list" parent="eleves_eleve_cat"
+                  action="eleve_action_window"/>
+
+    </data>
+</odoo>

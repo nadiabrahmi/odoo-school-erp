@@ -1,0 +1,84 @@
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+        <record model="ir.ui.view" id="livre_list_view">
+            <field name="name">List des livres</field>
+            <field name="model">bibliotheque.livre</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="titre"/>
+                    <field name="type"/>
+                    <field name="nb_page"/>
+                    <field name="quantite"/>
+                    <field name="auteur"/>
+                    <field name="date_edition"/>
+                    <field name="categorie_id"/>
+                </tree>
+            </field>
+        </record>
+
+        <!--   form view-->
+        <record model="ir.ui.view" id="livre_form_view">
+            <field name="name">Livre Form</field>
+            <field name="model">bibliotheque.livre</field>
+            <field name="arch" type="xml">
+                <form>
+                    <style>
+                        .openerp .Your_custom_class > img { height: 140px; width: 120px; }
+                    </style>
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="photo" widget="image" class="Your_custom_class"
+                                       options='{"preview_image": "photo"}'/>
+                            </group>
+                            <group>
+                                <field name="titre"/>
+                                <field name="code"/>
+                                <field name="type"/>
+                                <field name="nb_page"/>
+                                <field name="quantite"/>
+                                <field name="auteur"/>
+                                <field name="date_edition"/>
+                                <field name="categorie_id"/>
+                                <field name="description"/>
+                                <field name="quantite_dispo"/>
+                            </group>
+                        </group>
+                        <hr></hr>
+                        <notebook>
+                            <page string="List des Emprunteurs">
+                                <field name="emprunteurs_ids" nolabel="1" select="1" colspan="4">
+                                    <tree editable="top">
+                                        <field name="eleve_id"/>
+                                        <!--                                        <field name="livre_id"/>-->
+                                        <field name="date_emprunte"/>
+                                        <field name="is_adhere"/>
+                                    </tree>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <div class="oe_chatter">
+                        <field name="message_follower_ids" widget="mail_followers"></field>
+                        <field name="message_ids" widget="mail_thread"></field>
+                    </div>
+                </form>
+            </field>
+        </record>
+        <!-- actions opening views on models -->
+        <record model="ir.actions.act_window" id="livre_action_window">
+            <field name="name">List des Livres</field>
+            <field name="res_model">bibliotheque.livre</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <!-- Top menu item -->
+
+        <menuitem name="Bibliothèque" id="bibliotheque.menu_root"/>
+
+        <menuitem name="Livres" id="livre_menu_cat" parent="bibliotheque.menu_root"/>
+        <menuitem name="List des livres" id="livre_list" parent="livre_menu_cat" action="livre_action_window"/>
+
+    </data>
+</odoo>

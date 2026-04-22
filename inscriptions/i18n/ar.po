@@ -1,0 +1,1629 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* inscriptions
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 12.0-20210218\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-08-02 22:20+0000\n"
+"PO-Revision-Date: 2021-08-02 22:20+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: inscriptions
+#: model:mail.template,body_html:inscriptions.email_template_emp
+msgid "\n"
+"                    <p></p>\n"
+"            "
+msgstr ""
+
+#. module: inscriptions
+#: model:mail.template,subject:inscriptions.email_template_emp
+msgid "${object.l_name} Invitation"
+msgstr ""
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "<b>CF</b>"
+msgstr "المعامل"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "<b>Coefficient</b>"
+msgstr "المعامل"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "<b>Examen national</b>"
+msgstr "امتحان وطني"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "<b>Matières</b>"
+msgstr "المواد الدراسية"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "<b>Note *CF</b>"
+msgstr "النقطة * المعامل"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "<b>Note/20</b>"
+msgstr "20/النقطة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "<b>Note</b>"
+msgstr "النقطة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "<b>Notes</b>"
+msgstr "النقط"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "<b>Remarques</b>"
+msgstr "الملاحظات"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "<br/>\n"
+"                                C.N.E:"
+msgstr "الرقم الوطني للطالب"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "<br/>\n"
+"                                Est inscrit(e) dans notre établissement au titre de\n"
+"                                l'année scolaire"
+msgstr "مسجل في مدرستنا في رسم السنة الدراسية "
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "<br/>\n"
+"                                Le Directeur"
+msgstr "المدير"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "<br/>\n"
+"                                Niveau:"
+msgstr "المستوى"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "<br/>\n"
+"                                Né(e) le:"
+msgstr "مزداد بتاريخ"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "<br/>\n"
+"                                classe:"
+msgstr "القسم"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_eleve
+msgid "<br/>\n"
+"                        CNE :"
+msgstr "الرقم الوطني للطالب"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_eleve
+msgid "<br/>\n"
+"                        DateNaissance :"
+msgstr "مزداد بتاريخ"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_eleve
+msgid "<br/>\n"
+"                        Parent :"
+msgstr "ولي الامر"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_eleve
+msgid "<br/>\n"
+"                        Sexe :"
+msgstr "الجنس"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "<span style=\"color: white;\">ttttttt </span>\n"
+"                                        Nombre des élèves"
+msgstr "عدد التلاميذ"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_view_kanban
+msgid "<strong>Anné scolaire :</strong>"
+msgstr "السنة الدراسية"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_form_view
+msgid "Absence"
+msgstr "الغياب"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__excuse
+msgid "Absence excusé"
+msgstr "غياب مبرر"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__absences_ids
+msgid "Absences"
+msgstr "الغيابات"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: inscriptions
+#: model:res.groups,name:inscriptions.group_inscriptions_admin
+msgid "Admin"
+msgstr "المدير"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__adresse
+msgid "Adresse"
+msgstr ""
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__age
+msgid "Age"
+msgstr "العمر"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__annee_id
+msgid "Annee"
+msgstr "السنة الدراسية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__annee_scolaire_id
+msgid "Annee Scolaire"
+msgstr "السنة الدراسية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__annee
+#: model_terms:ir.ui.view,arch_db:inscriptions.mois_search_view
+msgid "Année"
+msgstr "السنة الدراسية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__current
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_anneescolaire__current
+msgid "Année courante"
+msgstr "سنة دراسية حالية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__annee
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__year_id
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "Année scolaire"
+msgstr "السنة الدراسية"
+
+#. module: inscriptions
+#: model:ir.ui.menu,name:inscriptions.inscriptions_annee_cat
+msgid "Années scolaires"
+msgstr "السنوات الدراسية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__assurance
+msgid "Assurance"
+msgstr "التأمين"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: inscriptions
+#: model:ir.actions.report,name:inscriptions.report_inscription_card
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "Attestation de scolarité"
+msgstr "شهادة مدرسية"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,etat_sanitaire:0
+msgid "Autres"
+msgstr "اشياء اخرى"
+
+#. module: inscriptions
+#: model:res.groups,name:inscriptions.group_inscriptions_biblio
+msgid "Bibliothécaire"
+msgstr "موظف المكتبة"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,etat_sanitaire:0
+msgid "Bonne"
+msgstr "جيدة"
+
+#. module: inscriptions
+#: model:ir.actions.report,name:inscriptions.report_bulletein_card
+msgid "Bulletin S1"
+msgstr "نتائج الدورة الاولى"
+
+#. module: inscriptions
+#: model:ir.actions.report,name:inscriptions.report_bulletein_card2
+msgid "Bulletin S2"
+msgstr "نتائج الدورة الثانية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__cne
+msgid "CNE"
+msgstr "الرقم الوطني للطالب"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__cni
+msgid "CNI"
+msgstr "رقم البطاقة الوطنية"
+
+#. module: inscriptions
+#: sql_constraint:inscriptions.parent:0
+msgid "CNI doit etre unique"
+msgstr "رقم البطاقة الوطنية مكرر"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__categorie_id
+msgid "Categorie"
+msgstr "مجال"
+
+#. module: inscriptions
+#: model:ir.module.category,description:inscriptions.module_category_school
+msgid "Category for School"
+msgstr "مجال"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.matieres_search_view
+msgid "Catégorie"
+msgstr "مجال"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.categorie_form_view
+msgid "Catégorie de Matière"
+msgstr "مجال المادة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__classe_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__classe_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__classe_id
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_search_view
+msgid "Classe"
+msgstr "القسم"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "Classe:"
+msgstr "القسم"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__classes_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__classes_ids
+#: model:ir.ui.menu,name:inscriptions.inscriptions_classes_cat
+#: model_terms:ir.ui.view,arch_db:inscriptions.niveau_form_view
+msgid "Classes"
+msgstr "الاقسام"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__code
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__code
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__code
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__code
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "Code"
+msgstr "الكود"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_mois__code
+msgid "Code of Academic month"
+msgstr "كود الشهر"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__color
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__color
+msgid "Color Index"
+msgstr "اللون"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__company_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__company_id
+msgid "Company"
+msgstr "المؤسسة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__comportement
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "Comportement"
+msgstr "التعامل"
+
+#. module: inscriptions
+#: model:ir.ui.menu,name:inscriptions.inscription_configuration
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle__create_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle__create_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__date_start
+msgid "Date Début"
+msgstr "تاريخ البدء"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_anneescolaire__date_start
+msgid "Date Début de l'année scolaire"
+msgstr "تاريخ البدء"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__date_stop
+msgid "Date Fin"
+msgstr "تاريخ الانتهاء"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_anneescolaire__date_stop
+msgid "Date Fin de l'année scolaire"
+msgstr "تاريخ الانتهاء"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__date
+msgid "Date Naissance"
+msgstr "مزداد بتاريخ"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__date_inscription
+msgid "Date d'inscription"
+msgstr "تاريخ التسجيل"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__date_start
+msgid "Date début"
+msgstr "تاريخ البدء"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__date_stop
+msgid "Date fin"
+msgstr "تاريخ الانتهاء"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__description
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__description
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "Description"
+msgstr "الوصف"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__currency_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__currency_id
+msgid "Devise"
+msgstr "العملة"
+
+#. module: inscriptions
+#: model:res.groups,name:inscriptions.group_inscriptions_dirc_peda
+msgid "Directeur pédagogique"
+msgstr "المدير التربوي"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle__display_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "Documents"
+msgstr "الوثائق"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,etat_sanitaire:0
+msgid "Déficence Auditive"
+msgstr "ضعف السمع"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,etat_sanitaire:0
+msgid "Déficence Visuelle"
+msgstr "ضعف البصر"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+#: model_terms:ir.ui.view,arch_db:inscriptions.parent_form_view
+msgid "Ecole"
+msgstr "مدرسة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__eleve_id
+msgid "Eleve"
+msgstr "التلميذ"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_eleve
+msgid "Eleve Card"
+msgstr "بطاقة التلميذ"
+
+#. module: inscriptions
+#: model:ir.actions.report,name:inscriptions.report_eleve_card
+msgid "Eleve Label (PDF)"
+msgstr "بطاقة التلميذ (PDF)"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__eleves_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__eleves_ids
+msgid "Eleves"
+msgstr "التلاميذ"
+
+#. module: inscriptions
+#: model:res.groups,name:inscriptions.group_inscriptions_eleve
+msgid "Elève"
+msgstr "تلميذ"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__eleve_id1
+msgid "Elève ID"
+msgstr "هوية التلميذ"
+
+#. module: inscriptions
+#: model:ir.ui.menu,name:inscriptions.eleves_eleve_cat
+#: model_terms:ir.ui.view,arch_db:inscriptions.groupe_form_view
+msgid "Elèves"
+msgstr "التلاميذ"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__email
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__email
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.groupe_form_view
+msgid "Emplois Temps"
+msgstr "استعمال الزمن"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_hr_employee
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__employees_ids
+msgid "Employees"
+msgstr "الموظفون"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,etat_sanitaire:0
+msgid "Endicape"
+msgstr "ذوي الاحتياجات الخاصة"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_mois__date_stop
+msgid "Ending of academic month"
+msgstr "نهاية الشهر"
+
+#. module: inscriptions
+#: model:res.groups,name:inscriptions.group_inscriptions_enseignant
+msgid "Enseignant"
+msgstr "الاستاذ"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.niveau_form_view
+msgid "Enseignants"
+msgstr "الاساتذة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "Etablissement\n"
+"                                        <strong>\n"
+"                                            Ecole Ibn Sina, Oujda\n"
+"                                        </strong>"
+msgstr "مدرسة ابن سينا بوجدة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__etat_sanitaire
+msgid "Etat Sanitaire"
+msgstr "الحلة الصحية"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,sexe:0
+#: selection:inscriptions.parent,sexe:0
+msgid "Feminin"
+msgstr "انثى"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__file1_name
+msgid "Fichier"
+msgstr "ملف"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__filiere_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__filiere_id
+msgid "Filiere"
+msgstr "الشعبة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__filieres_ids
+msgid "Filieres"
+msgstr "الشعب"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "Filière :"
+msgstr "الشعبة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.classes_form_view
+msgid "Filières"
+msgstr "الشعب"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "المتابعون (القنوات)"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__fonction
+msgid "Fonction"
+msgstr "المهنة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__frais
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__frais1
+msgid "Frais Scolarité"
+msgstr "تكاليف المدرسة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__divers
+msgid "Frais d'inscription"
+msgstr "تكاليف التسجيل"
+
+#. module: inscriptions
+#: model:ir.module.category,name:inscriptions.module_category_school
+msgid "Gestion des écoles"
+msgstr "ادارة المدرسة"
+
+#. module: inscriptions
+#: model:res.groups,name:inscriptions.group_inscriptions_gest_adm
+msgid "Gestionnaire administratif"
+msgstr "المدير الاداري"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_search_view
+msgid "Group By"
+msgstr "تجميع حسب"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__groupe_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__groupe_id
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "Groupe"
+msgstr "المجموعة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_hr_employee__groupes_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__groupes_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__groupes_ids
+#: model_terms:ir.ui.view,arch_db:inscriptions.classes_form_view
+#: model_terms:ir.ui.view,arch_db:inscriptions.filiere_form_view
+msgid "Groupes"
+msgstr "المجموعات"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "Génrer les mois"
+msgstr "انشئ الشهور"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle__id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_classe__message_unread
+msgid "If checked new messages require your attention."
+msgstr "إذا كان محددًا، فهناك رسائل جديدة تحتاج لرؤيتها."
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_classe__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا كان محددًا، فهناك رسائل جديدة تحتاج لرؤيتها."
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_classe__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا كان محددًا، فقد حدث خطأ في تسليم بعض الرسائل."
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "Information Personnelle"
+msgstr "المعلومات الشخصية"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "Informations Générales"
+msgstr "المعلومات العامة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_form_view
+msgid "Informations d'Inscription"
+msgstr "معلومات حول التسجيل"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "Informations sur l'inscription scolaire"
+msgstr "معلومات حول التسجيل المدرسي"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__inscription_id
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_form_view
+msgid "Inscription"
+msgstr "التسجيل المدرسي"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__Montant_inscr_remise
+msgid "Inscription Remise"
+msgstr "خصم التسجيل"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__inscriptions_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__inscriptions_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__inscriptions_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__inscriptions_ids
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_search_view
+msgid "Inscriptions"
+msgstr " لائحة المسجلين"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__inscrptions_ids
+msgid "Inscrptions"
+msgstr "لائحة المسجلين"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle____last_update
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre____last_update
+msgid "Last Modified on"
+msgstr "آخر تعديل في"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle__write_uid
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle__write_date
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: inscriptions
+#: sql_constraint:inscriptions.classe:0
+msgid "Le Code doit etre unique"
+msgstr "معرف غير صالح"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "Le directeur de l'école Ibn Sina d'Oujda, atteste que\n"
+"                                    l'élève:"
+msgstr "مدير مدرسة ابن سينا يشهد ان التلميذ"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "Les mois"
+msgstr "الشهور"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__ville
+msgid "Lieu de Naissance"
+msgstr "مكان الازدياد"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.matiere_form_view
+msgid "List des Enseignants"
+msgstr "قائمة الاساتذة"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.matiere_action_window
+#: model:ir.ui.menu,name:inscriptions.inscriptions_matieres_list
+msgid "List des Matières"
+msgstr "قائمة المواد الدراسية"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.annee_action_window
+msgid "List des années scolaires"
+msgstr "قائمة السنوات المدرسية"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.categorie_action_window
+#: model:ir.ui.menu,name:inscriptions.inscriptions_categories_list
+msgid "List des catégories"
+msgstr "قائمة المجالات"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.classes_action_window
+#: model:ir.ui.menu,name:inscriptions.inscriptions_classes_list
+msgid "List des classes"
+msgstr "قائمة الاقسام"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.filiere_action_window
+#: model:ir.ui.menu,name:inscriptions.inscriptions_filieres_list
+msgid "List des filières"
+msgstr "قائمة الشعب"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.groupe_action_window
+msgid "List des groupes"
+msgstr "قائمة المجموعات"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.inscription_action_window
+msgid "List des inscriptions"
+msgstr "قائمة المسجلين"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.categorie_form_view
+msgid "List des matières"
+msgstr "قائمة المواد الدراسية"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.mois_action_window
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__month_ids
+#: model:ir.ui.menu,name:inscriptions.inscriptions_mois_list
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "List des mois"
+msgstr "قائمة الشهور"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.niveau_action_window
+#: model:ir.ui.menu,name:inscriptions.inscriptions_niveaux_list
+msgid "List des niveaux"
+msgstr "قائمة المستويات"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.parent_action_window
+#: model:ir.ui.menu,name:inscriptions.eleves_parents_list
+msgid "List des parents"
+msgstr "قائمة اولياء الامر"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.remise_action_window
+#: model:ir.ui.menu,name:inscriptions.inscriptions_remises_list
+msgid "List des remises"
+msgstr "قائمة الخصوم"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.salle_action_window
+#: model:ir.ui.menu,name:inscriptions.inscriptions_salles_cat
+msgid "List des salles"
+msgstr "قائمة القاعات"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.semestre_action_window
+#: model:ir.ui.menu,name:inscriptions.inscriptions_semestre_list
+msgid "List des semestres"
+msgstr "قائمة الدورات"
+
+#. module: inscriptions
+#: model:ir.actions.act_window,name:inscriptions.eleve_action_window
+#: model:ir.ui.menu,name:inscriptions.Eleves_list
+#: model_terms:ir.ui.view,arch_db:inscriptions.classes_form_view
+msgid "List des élèves"
+msgstr "قائمة التلاميذ"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "المرفق الرئيسي"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,sexe:0
+#: selection:inscriptions.parent,sexe:0
+msgid "Masculin"
+msgstr "ذكر"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_hr_employee__matiere_id
+msgid "Matiere"
+msgstr "مادة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie__matieres_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__matieres_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__matieres_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__matieres_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__matieres_ids2
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__matieres_ids
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__matieres_ids2
+msgid "Matieres"
+msgstr "المواد الدراسية"
+
+#. module: inscriptions
+#: model:ir.ui.menu,name:inscriptions.inscriptions_matiere_cat
+#: model_terms:ir.ui.view,arch_db:inscriptions.matiere_form_view
+#: model_terms:ir.ui.view,arch_db:inscriptions.niveau_form_view
+msgid "Matières"
+msgstr "المواد الدراسية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسائل"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__Montant
+msgid "Montant Total "
+msgstr "المبلغ الاجمالي"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__motif
+msgid "Motif"
+msgstr "التبرير"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "Name"
+msgstr "الاسم"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_eleve
+msgid "Name :"
+msgstr " الاسم"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_mois__name
+msgid "Name of Academic month"
+msgstr "شهر"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_hr_employee__niveau_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__niveau_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__niveau
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__niveau_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__niveau
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__niveau_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__niveau_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__niveau
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__niveau_id
+#: model_terms:ir.ui.view,arch_db:inscriptions.classe_search_view
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_search_view
+#: model_terms:ir.ui.view,arch_db:inscriptions.matieres_search_view
+msgid "Niveau"
+msgstr "مستوى"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "Niveau:"
+msgstr "المستوى"
+
+#. module: inscriptions
+#: model:ir.ui.menu,name:inscriptions.inscriptions_niveau_cat
+msgid "Niveaux"
+msgstr "المستويات الدراسية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_categorie__name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__l_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_filiere__fil_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__gr_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__mat_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_mois__name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__niv_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__l_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__rname
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_semsetre__name
+msgid "Nom"
+msgstr "الاسم"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__nom_complet
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__nom_complet
+msgid "Nom Complet"
+msgstr "الاسم الكامل"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "Nom et prénom :"
+msgstr "الاسم الكامل"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__nombre_absences
+msgid "Nombre Absences"
+msgstr "عدد التغيبات"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_groupe__nombre_eleves
+msgid "Nombre Eleves"
+msgstr "عدد التلاميذ"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__num_employee
+msgid "Nombre d'employées"
+msgstr "عدد الاساتذة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__num_classes
+msgid "Nombre de classes"
+msgstr "عدد الاقسام"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_niveau__num_groupes
+msgid "Nombre de groupes"
+msgstr "عدد المجموعات"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__num_inscriptions
+msgid "Nombre des élèves"
+msgstr "عدد التلاميذ"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,comportement:0
+msgid "Non-Chalant"
+msgstr "غير مبال"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,comportement:0
+msgid "Normal"
+msgstr "عادي"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "Nouvel inscription"
+msgstr "تسجيل جديد"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_has_error_counter
+msgid "Number of error"
+msgstr "عدد الأخطاء"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_classe__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "عدد الرسائل التي تتطلب إجراء"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_classe__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل الحادث بها خطأ في التسليم"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_classe__message_unread_counter
+msgid "Number of unread messages"
+msgstr "عدد الرسائل الجديدة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__code
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle__numero
+msgid "Numéro"
+msgstr "رقم"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__code
+msgid "Numéro d'inscription"
+msgstr "رقم التسجيل"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "Numéro d'inscription :"
+msgstr "رقم التسجيل"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "Né(e) le :"
+msgstr " مزداد ب"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_inscription
+msgid "Oujda le"
+msgstr "وجدة في"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__parent_id
+#: model:res.groups,name:inscriptions.group_inscriptions_parent
+msgid "Parent"
+msgstr "ولي الامر"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__parent_id1
+msgid "Parent ID"
+msgstr "ولي الامر"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__photo
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__photo
+msgid "Photo"
+msgstr "الصورة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.semestre_form_view
+msgid "Première/Deuxième semestre"
+msgstr "الدورة الاولى /الثانية"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,etat_sanitaire:0
+msgid "Problèmes d'Elocution"
+msgstr "مشاكل في المخاطبة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_matieres__professeurs_ids
+msgid "Professeurs"
+msgstr "الاساتذة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.parent_form_view
+msgid "Profession"
+msgstr "المهنة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__f_name
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__f_name
+msgid "Prénom"
+msgstr "الاسم الشخصي"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_form_view
+msgid "Pédagogique"
+msgstr "التربوية"
+
+#. module: inscriptions
+#: model:ir.actions.report,name:inscriptions.report_relve_card
+msgid "Relevé de notes"
+msgstr "بيان النقط"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "Relevé de notes semestre 1"
+msgstr "بيان النقط للدورة الاولى"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "Relevé de notes semestre 2"
+msgstr "بيان النقط للدورة الثانية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__remise
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__remise2
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__remise_id
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__remise_inscr
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_remise__remise
+msgid "Remise"
+msgstr "خصم"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__remise_id2
+msgid "Remise Id2"
+msgstr "خصم"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+msgid "Résultats du semestre 1"
+msgstr "نتائج الدورة الاولى"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+msgid "Résultats du semestre 2"
+msgstr "نتائج الدورة الثانية"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_salle__name
+msgid "Salle"
+msgstr "قاعة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "Santé"
+msgstr "الصحة"
+
+#. module: inscriptions
+#: model:ir.ui.menu,name:inscriptions.menu_root
+msgid "Scolarité"
+msgstr "ادارة المدرسة "
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_anneescolaire__semestres_ids
+msgid "Semestres"
+msgstr "الدورات"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__sexe
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__sexe
+msgid "Sexe"
+msgstr "الجنس"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_mois__date_start
+msgid "Starting of academic month"
+msgstr "تاريخ البدء"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.annee_form_view
+msgid "Stop Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.inscription_form_view
+msgid "Tarifs"
+msgstr "الرسوم"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_eleve__photo
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_inscription__photo
+msgid "This field holds the image used for as companyLogo"
+msgstr ""
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_report_inscriptions_report_timetable
+msgid "Timetable details"
+msgstr " تفاصيل استعمال الزمن"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_eleve__file1
+msgid "Télécharger un fichier"
+msgstr "تحميل ملف"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_parent__telephonne
+msgid "Téléphone"
+msgstr "رقم الهاتف"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_unread
+msgid "Unread Messages"
+msgstr "الرسائل الجديدة"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "عدد الرسائل الجديدة"
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,comportement:0
+msgid "Violant"
+msgstr "عنيف"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: inscriptions
+#: model:ir.model.fields,help:inscriptions.field_inscriptions_classe__website_message_ids
+msgid "Website communication history"
+msgstr "سجل تواصل الموقع"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "année scolaire"
+msgstr "السنة الدراسية"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.classe_search_view
+msgid "classe"
+msgstr "قسم"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "classe:"
+msgstr "القسم"
+
+#. module: inscriptions
+#: sql_constraint:inscriptions.eleve:0
+msgid "cne doit etre unique"
+msgstr "الرقم الوطني للطالب غير صالح"
+
+#. module: inscriptions
+#: model_terms:ir.actions.act_window,help:inscriptions.eleve_action_window
+msgid "create a new quotation, the first step ..."
+msgstr ""
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__start
+msgid "de "
+msgstr "من"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.semestre_form_view
+msgid "e.g 1"
+msgstr "مثال 1"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.niveau_form_view
+msgid "e.g Lycée"
+msgstr "مثال Lycée"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_eleves_eleve
+msgid "eleves.eleve"
+msgstr "التلميذ"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_employees_employee
+msgid "employees.employee"
+msgstr "الموظف"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_Bulletein2
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "fait le"
+msgstr "حرر في"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_absence
+msgid "inscriptions.absence"
+msgstr "الغياب"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_anneescolaire
+msgid "inscriptions.anneescolaire"
+msgstr ""
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_bus
+msgid "inscriptions.bus"
+msgstr "النقل المدرسي"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_categorie
+msgid "inscriptions.categorie"
+msgstr "مجال"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_charges
+msgid "inscriptions.charges"
+msgstr ""
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_classe
+msgid "inscriptions.classe"
+msgstr "قسم"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_eleve
+msgid "inscriptions.eleve"
+msgstr "تلميذ"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_emploitemps
+msgid "inscriptions.emploitemps"
+msgstr "استعمال الزمن"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_emploitempsline
+msgid "inscriptions.emploitempsline"
+msgstr "استعمال الزمن"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_employee
+msgid "inscriptions.employee"
+msgstr ""
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_evaluation
+msgid "inscriptions.evaluation"
+msgstr "المتحان المراقبة المستمرة"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_filiere
+msgid "inscriptions.filiere"
+msgstr "شعبة"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_groupe
+msgid "inscriptions.groupe"
+msgstr "المجموعة"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_inscription
+msgid "inscriptions.inscription"
+msgstr "التسجيل"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_matieres
+msgid "inscriptions.matieres"
+msgstr "المواد الدراسية"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_mois
+msgid "inscriptions.mois"
+msgstr ""
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_niveau
+msgid "inscriptions.niveau"
+msgstr "مستوى"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_note
+msgid "inscriptions.note"
+msgstr "النقط"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_parent
+msgid "inscriptions.parent"
+msgstr "ولي الامر"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_payment
+msgid "inscriptions.payment"
+msgstr "دفع"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_reglement
+msgid "inscriptions.reglement"
+msgstr "قانون"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_remise
+msgid "inscriptions.remise"
+msgstr "خصم"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_salle
+msgid "inscriptions.salle"
+msgstr "القاعة"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_semsetre
+msgid "inscriptions.semsetre"
+msgstr "الدورة"
+
+#. module: inscriptions
+#: model:ir.model,name:inscriptions.model_inscriptions_service
+msgid "inscriptions.service"
+msgstr ""
+
+#. module: inscriptions
+#: selection:inscriptions.eleve,comportement:
+msgid "isolationniste"
+msgstr "وحداني"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_absence__end_time
+msgid "jusqu'à"
+msgstr "الى"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "list des inscriptions"
+msgstr "قائمة التسجيلات"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.remise_form_view
+msgid "list des élèves"
+msgstr "قائمة التلاميذ"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.parent_form_view
+msgid "list des élèves fils"
+msgstr "قائمة التلاميذ الابناء"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.matieres_search_view
+msgid "matieres"
+msgstr "المواد الدراسية"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.mois_search_view
+msgid "mois"
+msgstr "الشهور"
+
+#. module: inscriptions
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_classe__niveau
+#: model:ir.model.fields,field_description:inscriptions.field_inscriptions_inscription__niveau
+msgid "niveau"
+msgstr "المستوى"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+#: model_terms:ir.ui.view,arch_db:inscriptions.parent_form_view
+msgid "nom"
+msgstr "الاسم العائلي"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "prenom"
+msgstr "الاسم الشخصي"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.parent_form_view
+msgid "prénom"
+msgstr "الاسم الشخصي"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "remise scolarité %"
+msgstr "خصم للتكاليف الدراسة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "remise transport %"
+msgstr "خصم لتكاليف النقل المدرسي"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.eleve_form_view
+msgid "suivi de la santé"
+msgstr "تتبع الصحة"
+
+#. module: inscriptions
+#: model_terms:ir.ui.view,arch_db:inscriptions.report_releve
+msgid "ville\n"
+"                                        <strong>\n"
+"                                            Oujda\n"
+"                                        </strong>"
+msgstr "مدينة وجدة"
+
+#. module: inscriptions
+#: sql_constraint:inscriptions.inscription:0
+msgid "vous etes déja inscrit à cette année!"
+msgstr "سبق تسجيلكم في هذه  السنة الدراسية"
+
